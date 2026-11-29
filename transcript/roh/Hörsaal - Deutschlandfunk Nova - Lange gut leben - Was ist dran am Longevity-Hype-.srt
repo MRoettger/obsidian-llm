@@ -1,0 +1,1407 @@
+1
+00:00:05,880 --> 00:00:17,520
+Willkommen im Hörsaal, einem Podcast von Deutschlandfunk Nova. Zweimal die Woche gibt es bei uns frische, spannende wissenschaftliche Vorträge aus allen möglichen Themenbereichen.
+
+2
+00:00:17,520 --> 00:00:23,740
+Ich bin Katrin Ohlendorf. Herzlich willkommen. Schön, dass Sie dabei sind.
+
+3
+00:00:23,740 --> 00:00:32,880
+Und ich freue mich auch sehr, dass Sie hier, unser Publikum auch, wir sind nämlich mal wieder unterwegs, das hört man jetzt wahrscheinlich auch schon, wenn man gerade den Podcast hört.
+
+4
+00:00:32,880 --> 00:00:39,820
+Wir sind in Halle an der Saale beim Silbersalz Science & Media Festival zu Gast, zum dritten Mal schon.
+
+5
+00:00:39,820 --> 00:00:46,300
+Das freut mich sehr, weil das ist wirklich ein ganz tolles Festival. Wie immer verlinke ich euch das, dann könnt ihr euch das nochmal anschauen.
+
+6
+00:00:46,300 --> 00:00:49,740
+Es ist der 30. Oktober 2026.
+
+7
+00:00:49,740 --> 00:00:55,320
+Und dieses Jahr ist das Festival-Motto: Ich verbesser dich.
+
+8
+00:00:55,320 --> 00:01:02,760
+Das heißt, es dreht sich hier in Halle gerade alles um körperliche und geistige Gesundheit in allen Facetten.
+
+9
+00:01:02,760 --> 00:01:08,040
+Und wir vom Hörsaal, wir haben uns ein, ich würde mal sagen, ziemlich großes Thema rausgesucht.
+
+10
+00:01:08,040 --> 00:01:16,720
+Wir haben uns vorgenommen, uns heute mit der Frage zu befassen, wie können wir möglichst lange, möglichst gut leben.
+
+11
+00:01:16,720 --> 00:01:25,520
+Longevity ist das Stichwort. Und ich glaube, das wünschen sich relativ viele, ein gutes, langes Leben.
+
+12
+00:01:25,520 --> 00:01:32,160
+Und weil sich das so viele wünschen, gibt es auch viele Leute, die sich wünschen, damit so ein bisschen Geld verdienen zu können.
+
+13
+00:01:32,160 --> 00:01:33,900
+Also es gibt viele
+
+14
+00:01:33,900 --> 00:01:38,600
+Produkte, es gibt Trends, es gibt auch viele Versprechen.
+
+15
+00:01:38,600 --> 00:01:51,300
+Es gibt auch viele seriöse Forschung. Nur ist es vielleicht für Leute, die nicht selber aus der Forschung kommen, die in Social Media was lesen, in der Zeitung, gar nicht so einfach zu unterscheiden, was ist Fakt
+
+16
+00:01:51,300 --> 00:01:57,060
+und was ist Fiktion. Und das machen wir heute und da haben wir Hilfe.
+
+17
+00:01:57,060 --> 00:02:01,900
+Und zwar von Ursula Müller-Werdan, Altersmedizinerin. Kommen Sie gerne zu mir.
+
+18
+00:02:01,900 --> 00:02:09,220
+Ein herzliches Willkommen.
+
+19
+00:02:09,220 --> 00:02:11,000
+Schön, dass Sie da sind.
+
+20
+00:02:11,000 --> 00:02:18,600
+Ursula Müller-Werdan ist Professorin, Direktorin der Klinik für Geriatrie und Altersmedizin der Charité Berlin.
+
+21
+00:02:18,600 --> 00:02:25,900
+Außerdem ärztliche Leitung und medizinische Geschäftsführung des Evangelischen Geriatriezentrums in Berlin.
+
+22
+00:02:25,900 --> 00:02:32,240
+Und erste Vorsitzende der Deutschen Gesellschaft für Innere Medizin. Und ich könnte noch viel mehr erzählen, was Sie alles machen.
+
+23
+00:02:32,240 --> 00:02:40,940
+Deswegen bin ich sehr froh, dass Sie die Zeit haben und uns heute so ein bisschen auseinanderdividieren, was wahr ist und was falsche Versprechen sind.
+
+24
+00:02:40,940 --> 00:02:47,000
+Wir gehen gleich in den Vortrag. Ich würde mich noch dafür interessieren, kurz Altersforschung, Longevity.
+
+25
+00:02:47,000 --> 00:02:58,240
+Was ist es, das mache ich auch schon sehr lange, sehr intensiv. Was ist es, was Sie gehookt hat, sage ich mal, was Sie so begeistert hat an dem Thema und was uns vielleicht auch begeistern sollte?
+
+26
+00:02:58,240 --> 00:03:07,120
+Ja, also ich bin ja auch Kardiologin und habe mich dann vor so ungefähr 25 Jahren weiterentwickelt in die Altersmedizin.
+
+27
+00:03:07,120 --> 00:03:17,400
+Die Altersmedizin ist eine hochgradig personalisierte Medizin. Also es ist eine sehr individuelle Herangehensweise, ein spannendes Thema.
+
+28
+00:03:17,400 --> 00:03:21,200
+Und ja, ich finde, dass es faszinierend ist,
+
+29
+00:03:21,200 --> 00:03:32,280
+sich auch mit den Biografien der älteren Menschen zu beschäftigen, zu sehen, wie sich Krankheiten vielleicht auch biografisch bezogen entwickeln und wie man das Ganze auch prävenieren kann.
+
+30
+00:03:32,280 --> 00:03:38,340
+Also ich denke, ein vielfacettiges Thema und bin sehr glücklich mit meiner Berufswahl.
+
+31
+00:03:38,340 --> 00:03:44,880
+Prävenieren heißt Prävention, also sprich Vorbeugen, also was wir alle tun können, damit wir möglichst lange, möglichst gut altern.
+
+32
+00:03:44,880 --> 00:03:52,760
+Genau, das leitet eigentlich gleich über zur Longevity, weil das ist sozusagen ein ganz extremer Ansatz der Prävention, genauer betrachtet.
+
+33
+00:03:52,760 --> 00:04:02,040
+Und neu dabei ist eigentlich nur die Begrifflichkeit, das Wort Longevity, die Bemühungen, möglichst lange gesund zu leben, die gibt es ja schon lange.
+
+34
+00:04:02,040 --> 00:04:09,480
+Und da hat die Medizin tatsächlich auch schon ein paar Angebote, die ich Ihnen vielleicht auch nahe bringen kann im Rahmen des Vortrags.
+
+35
+00:04:09,480 --> 00:04:15,520
+Dann machen wir genau das jetzt. Dann würde ich sagen, Bühne frei, Ursula Müller-Werdan, lange gut leben.
+
+36
+00:04:15,520 --> 00:04:21,340
+Was ist dran am Longevity-Hype? Dankeschön für die Einladung, Frau Ohlendorf. Danke.
+
+37
+00:04:21,340 --> 00:04:32,600
+Ja, schönen guten Tag, meine sehr geehrten Damen und Herren. Ich freue mich, dass ich Ihnen heute was erzählen darf zum Thema lange gut leben.
+
+38
+00:04:32,600 --> 00:04:36,900
+Ja, wir wünschen uns natürlich alle, möglichst lange zu leben.
+
+39
+00:04:36,900 --> 00:04:42,260
+Trotzdem sehen viele Menschen mit Sorge auf das hohe Lebensalter.
+
+40
+00:04:42,260 --> 00:04:50,560
+Und gerade jüngere Menschen haben oft, sagen wir mal, sehr negativ geprägte Bilder vom alten Leben.
+
+41
+00:04:50,560 --> 00:04:52,720
+Und das
+
+42
+00:04:52,720 --> 00:05:06,420
+gipfelt so in diesem ikonischen Slogan dieser Band The Who aus den 70er-Jahren, „Hope I Die Before I Get Old“, also so dieses defätistische Bild des alten Menschen.
+
+43
+00:05:06,420 --> 00:05:18,420
+Inzwischen ist der Lead-Gitarrist dieser Gruppe, Pete Townshend, selber über 70 Jahre alt und Sie werden mir vielleicht beipflichten, wenn Sie sich diese Bilder hier vergleichen, dass er durchaus jetzt etwas entspannter rüberkommt
+
+44
+00:05:18,420 --> 00:05:28,320
+als noch in jüngeren Jahren. Also ich glaube, wir alle als Gesellschaft sind gefordert, auch unser Bild vom alten Menschen zu überdenken.
+
+45
+00:05:28,320 --> 00:05:33,900
+Und zwar diese Studie wollte ich Ihnen gerne mal zeigen. Für diejenigen, die das Bild nicht sehen, möchte ich vielleicht nochmal erklären.
+
+46
+00:05:33,900 --> 00:05:40,600
+Es geht hier um eine modellierte Betrachtung von über 1.000 Menschen aus der Allgemeinbevölkerung.
+
+47
+00:05:40,600 --> 00:05:52,540
+Und hier wird betrachtet, wie sich über die Lebensdekaden hinweg einerseits entwickelt: die körperliche Gesundheit und die Leistungsfähigkeit des Gehirns.
+
+48
+00:05:52,540 --> 00:06:01,660
+Und dieses Bild zeigt Ihnen, dass letztendlich all das über das Leben leider immer weiter bergab geht.
+
+49
+00:06:01,660 --> 00:06:12,760
+Andererseits die mentale Gesundheit, was man vielleicht mit allgemeinem Wohlbefinden übersetzen könnte, das ist erfreulicherweise über die Lebenszeit zunehmend.
+
+50
+00:06:12,760 --> 00:06:21,760
+Und das bringt uns zu einem ganz interessanten Aspekt der sogenannten Glücksforschung, nämlich, dass ältere Menschen keineswegs unglücklicher sind als jüngere.
+
+51
+00:06:21,760 --> 00:06:30,260
+Vielleicht erinnert sich der eine oder andere noch an seine eigene Jugend, Teenagerzeit und mag sich fragen, war ich da wirklich besser drauf?
+
+52
+00:06:30,260 --> 00:06:37,300
+Meistens kommt die Antwort eher nein. Ich fühle mich so in meinem jetzt gereiften Lebensalter durchaus wohler.
+
+53
+00:06:37,300 --> 00:06:42,600
+Und die Bundesregierung legt ja regelmäßig sogenannte Altenberichte vor.
+
+54
+00:06:42,600 --> 00:06:48,600
+Das ist eine Serie von Publikationen, die seit den 80er-Jahren aufgelegt wird.
+
+55
+00:06:48,600 --> 00:06:53,860
+Und der sogenannte sechste Altersbericht hat sich eben beschäftigt mit der Kultur
+
+56
+00:06:53,860 --> 00:07:06,460
+des Alterns und unseren Altersbildern. Und ich glaube schon, dass wir einfach mal dagegen arbeiten müssen, um zu zeigen, dass alte Menschen eben durchaus noch aktiv sind, Teilhabe
+
+57
+00:07:06,460 --> 00:07:19,140
+an unserer Gemeinschaft haben und haben möchten. Und tatsächlich der letzte Altersbericht, der publiziert worden ist, der neunte Altersbericht, zeigt zum Beispiel jetzt mal für
+
+58
+00:07:19,140 --> 00:07:26,920
+die Bevölkerung, wie viele Menschen eigentlich inzwischen tatsächlich auch digital unterwegs sind.
+
+59
+00:07:26,920 --> 00:07:34,680
+Also das ist der Anteil der Personen mit Internetzugang. Bei den über 80-Jährigen sind das über die Hälfte.
+
+60
+00:07:34,680 --> 00:07:47,140
+Das heißt also, wir sollten unser Bild, das wir als Gesellschaft entwickeln und transportieren vom alten Menschen, wirklich mal überdenken und versuchen, hier die positiven Facetten auch
+
+61
+00:07:47,140 --> 00:07:49,200
+herauszustellen.
+
+62
+00:07:49,200 --> 00:08:01,300
+Die Weltgesundheitsorganisation und die Vereinten Nationen haben sogar jetzt eine Kampagne, eine Proklamation ins Leben gerufen, die für das laufende
+
+63
+00:08:01,300 --> 00:08:05,220
+Jahrzehnt 2020 bis 2030
+
+64
+00:08:05,220 --> 00:08:18,660
+die Dekade des gesunden Alterns ausruft. Und letztendlich steht dahinter der Appell an alle Staaten, Gemeinwesen, möglichst Umgebungsbedingungen
+
+65
+00:08:18,660 --> 00:08:27,900
+zu schaffen, die der älteren Bevölkerung den Erhalt und ein Wohlbefinden im höheren Lebensalter ermöglichen.
+
+66
+00:08:27,900 --> 00:08:40,420
+Hier zeige ich Ihnen mal die aktuellen Daten zur Lebenserwartung gerechnet ab Geburt, einschließlich einer Projektion in die Zukunft und zwar weltweit.
+
+67
+00:08:40,420 --> 00:08:46,400
+Letztendlich zeigt uns diese Abbildung zweierlei, nämlich erst mal erfreulich.
+
+68
+00:08:46,400 --> 00:08:53,580
+Es geht eigentlich überall auf der Welt nach oben mit der Lebenserwartung gerechnet ab Geburt.
+
+69
+00:08:53,580 --> 00:09:03,440
+Andererseits will ich nicht verschweigen, dass es natürlich weltweit große, große Unterschiede gibt, was die durchschnittliche Lebenserwartung ab Geburt anbelangt.
+
+70
+00:09:03,440 --> 00:09:10,200
+Und da gibt es natürlich große Unterschiede zwischen den sogenannten High, Middle und Low Income Countries.
+
+71
+00:09:10,200 --> 00:09:22,400
+Das heißt also, nicht allein die medizinische Versorgung entscheidet, ob ein Mensch die Chance hat, möglichst lange gut zu leben, sondern natürlich darüber hinaus auch sowas wie
+
+72
+00:09:22,400 --> 00:09:27,760
+Wohlstand und allgemeine Lebensbedingungen, Hygiene, Versorgung.
+
+73
+00:09:27,760 --> 00:09:33,060
+Aber der Trend geht überall, wie gesagt, weltweit nach oben.
+
+74
+00:09:33,060 --> 00:09:40,020
+Wie sieht es denn nun in Deutschland aus? Also auch hier gute Nachrichten. Im letzten Jahr 2025
+
+75
+00:09:40,020 --> 00:09:48,280
+gibt es neue Höchstwerte zu vermelden für die Lebenserwartung sowohl von Männern als auch von Frauen ab Geburt.
+
+76
+00:09:48,280 --> 00:10:00,580
+Also Frauen sehen Sie im Mittel schon fast 84 Jahre, Männer etwas zwischen 79 und 80 Jahren, wohlgemerkt im Mittel, gerechnet ab Geburt.
+
+77
+00:10:00,580 --> 00:10:04,280
+Frauen haben hier offensichtlich bessere Karten.
+
+78
+00:10:04,280 --> 00:10:14,299
+Diese guten Nachrichten muss man nochmal besonders hervorheben vor dem Hintergrund der bereits vergangenen Corona-Pandemie.
+
+79
+00:10:14,299 --> 00:10:26,479
+Hier kam es erstmalig tatsächlich seit 1970 dazu, dass es vorübergehend einen Abfall der sogenannten ferneren Lebenserwartung
+
+80
+00:10:26,479 --> 00:10:31,639
+der Menschen über 65 gab, sowohl von Männern als von Frauen.
+
+81
+00:10:31,639 --> 00:10:37,979
+Das war natürlich unerwartet, weil unsere Prognosen sind davon ausgegangen, es wird immer alles besser.
+
+82
+00:10:37,979 --> 00:10:41,560
+Dieses Bild zeige ich Ihnen deswegen, weil wir natürlich
+
+83
+00:10:41,560 --> 00:10:48,080
+schon bedenken müssen, je älter ein Mensch wird, selbst bei bester Gesundheit,
+
+84
+00:10:48,080 --> 00:10:59,599
+steigt eine Vulnerabilität, eine Empfänglichkeit für zum Beispiel Infektionserkrankungen und andere Krankheiten doch erheblich an.
+
+85
+00:10:59,599 --> 00:11:07,919
+Allerdings möchte ich den älteren Herrschaften, die hier vielleicht im Auditorium sitzen, nochmal auch Mut machen.
+
+86
+00:11:07,919 --> 00:11:20,080
+Diese Statistik zeigt eine andere Maßzahl der Lebenserwartung und zwar nicht die Lebenserwartung gerechnet ab Geburt, sondern die sogenannte fernere
+
+87
+00:11:20,080 --> 00:11:47,200
+Lebenserwartung, die ein Mensch noch vor sich hat, wenn sie oder er ein bestimmtes Alter erreicht hat.
+
+88
+00:11:47,200 --> 00:11:56,680
+eine bestimmte Lebensspanne bereits hinter sich hat, viele Risiken bereits überlebt sind und damit letztendlich
+
+89
+00:11:56,199 --> 00:11:57,820
+Zum Beispiel bei denjenigen Personen in Deutschland, die bereits 80 Jahre alt geworden sind, beträgt die fernere Lebenserwartung im Mittel noch so sieben bis acht Jahre. Und hier kommt ein ganz interessantes statistisches Phänomen zum Tragen, nämlich, dass wenn man
+
+90
+00:11:57,820 --> 00:12:04,900
+Also sogar 90-Jährige haben im Schnitt noch drei bis vier Lebensjahre vor sich.
+
+91
+00:12:04,900 --> 00:12:17,480
+Und natürlich sind wir gefordert, alle miteinander als Gemeinwesen diese Lebensjahre für diese betagten Menschen möglichst erfüllend und mit Gesundheit
+
+92
+00:12:17,480 --> 00:12:22,060
+und schmerzfrei zu gestalten.
+
+93
+00:12:22,060 --> 00:12:35,859
+Das war nochmal der Hinweis darauf, dass wir in die Zukunft auch in Deutschland projizieren, ein immer weiter steigendes, mittleres Lebensalter,
+
+94
+00:12:35,859 --> 00:12:38,659
+das die Menschen erreichen können.
+
+95
+00:12:38,659 --> 00:12:50,339
+Also prognostiziert für das Jahr 2070 würde der durchschnittliche Mann in Deutschland schon fast 85 Jahre werden können, die durchschnittliche Frau 88.
+
+96
+00:12:50,339 --> 00:12:56,419
+Das ist ein unglaublicher Erfolg. Man spricht ja immer von dem demografischen Wandel.
+
+97
+00:12:56,419 --> 00:13:06,279
+Ich würde sagen, es ist ein demografischer Erfolg. Das ist eine unglaubliche Leistung, gespiegelt zum Beispiel an der durchschnittlichen Lebenserwartung, die noch im 19.
+
+98
+00:13:06,279 --> 00:13:07,839
+Jahrhundert
+
+99
+00:13:07,839 --> 00:13:20,899
+maximal die Hälfte dessen betrug, was wir heute erleben dürfen. Also wir sollten uns eigentlich freuen, dass wir jetzt leben und diese Jahre uns geschenkt sind, im Mittel wohlgemerkt.
+
+100
+00:13:20,899 --> 00:13:26,700
+Natürlich bleibt aber die Sorge, bin ich denn während dieser Lebensspanne gesund?
+
+101
+00:13:26,700 --> 00:13:32,740
+Werde ich meine Lebenszeit genießen können oder wird es für mich eine Last sein?
+
+102
+00:13:32,740 --> 00:13:42,940
+Und natürlich ist es so, dass mit zunehmendem Lebensalter Menschen chronisch krank werden im statistischen Mittel.
+
+103
+00:13:42,940 --> 00:13:55,340
+So jenseits des 55. bis 60. Lebensjahres hat fast jeder Mensch eine oder mehrere chronische Erkrankungen, die dann oft gleichzeitig nebeneinander bestehen.
+
+104
+00:13:55,340 --> 00:14:00,380
+Also ganz häufig ist sowas wie die Kombination aus Bluthochdruck,
+
+105
+00:14:00,380 --> 00:14:02,580
+Diabetes mellitus
+
+106
+00:14:02,580 --> 00:14:07,820
+oder auch Arthritis, Arthrose, die typischen Leiden des alten Menschen.
+
+107
+00:14:07,820 --> 00:14:16,960
+Und natürlich ist diese Morbiditätslast für die Menschen eine Einschränkung der Lebensqualität.
+
+108
+00:14:16,960 --> 00:14:19,840
+Dieses Bild hier zeigt
+
+109
+00:14:19,840 --> 00:14:30,080
+Jeanne Louise Calment. Das ist die Person, die mutmaßlich das bisher höchste aktenkundige Lebensalter erreicht hat.
+
+110
+00:14:30,080 --> 00:14:35,880
+Sie wurde 122,5 Jahre alt, eine Zeitgenössin von Vincent van Gogh.
+
+111
+00:14:35,880 --> 00:14:44,460
+Und Sie können aber an dieser höchstbetagten Dame auch sehen, dass das hochbetagte Alter auch grausam sein kann.
+
+112
+00:14:44,460 --> 00:14:57,400
+Also sie war am Schluss blind und taub. Sie sehen diese verkrüppelten Hände, sodass man also natürlich auch mit einer gewissen Sorge in die höchstbetagte Existenz guckt.
+
+113
+00:14:57,400 --> 00:15:06,880
+Das ist schon richtig. Das Alter kann eben auch eine große gesundheitliche Belastung darstellen.
+
+114
+00:15:06,880 --> 00:15:16,960
+Aber zunächst mal wollen wir noch einen weiteren Aspekt beleuchten, nämlich, dass im Alter die Frauen die besseren Karten haben.
+
+115
+00:15:16,960 --> 00:15:26,680
+Es gibt also hier eine Hitliste oder eine Rankingliste derjenigen Menschen, die das höchste Lebensalter jemals erreicht haben.
+
+116
+00:15:26,680 --> 00:15:34,420
+Jetzt müssen die Männer mal ganz tapfer sein. Der erste Mann kommt erst auf Platz 29, ein Japaner.
+
+117
+00:15:34,420 --> 00:15:42,320
+Frauen haben also wesentlich bessere Karten, langlebig zu sein und ein höheres Lebensalter zu erreichen.
+
+118
+00:15:42,320 --> 00:15:48,460
+Wahrscheinlich ist nur ein kleiner Teil davon rein biologisch bedingt.
+
+119
+00:15:48,460 --> 00:15:54,940
+Der Großteil hängt möglicherweise eben mit dem Risikoverhalten des männlichen Geschlechts zusammen.
+
+120
+00:15:54,940 --> 00:16:07,140
+So gibt es eben Unterschiede in Europa, so in Deutschland ist der Unterschied zu etwa vier Jahre, aber in manchen asiatischen, osteuropäischen Ländern kann der Unterschied schon über acht Jahre
+
+121
+00:16:07,140 --> 00:16:20,760
+betragen zwischen Männern und Frauen, sodass also die Männer so ein bisschen das Sorgenkind auch sind, weil sie vielleicht weniger gut ihre eigene Gesundheit über das Leben hinweg managen.
+
+122
+00:16:20,760 --> 00:16:33,180
+Das ist so eine Abbildung aus dem Spiegel, die ich Ihnen hier zeige, wo nochmal dargestellt wird, das Delta in der Lebenserwartung zwischen Männern und Frauen weltweit betrachtet.
+
+123
+00:16:33,180 --> 00:16:41,280
+Und so im zentraleuropäischen Bereich sind wir eben in der Größenordnung von etwa vier Jahren Unterschied.
+
+124
+00:16:41,280 --> 00:16:53,800
+Und der orange Bereich, das ist dann ein Delta von acht oder noch mehr Jahren, sodass also vielleicht die Männer ein bisschen was von den Frauen an der Stelle lernen können.
+
+125
+00:16:53,800 --> 00:16:59,900
+Ja, und hier kommt nun die Krux des hohen Lebensalters, die Pflegebedürftigkeit.
+
+126
+00:16:59,900 --> 00:17:13,020
+Davor haben die meisten Menschen wirklich Angst. Und das ist eine Statistik aus dem letzten Jahr, die altersbezogen zeigt, wie viel Prozent der Bevölkerung
+
+127
+00:17:13,020 --> 00:17:15,820
+pflegebedürftig sind nach Altersgruppen.
+
+128
+00:17:15,820 --> 00:17:18,760
+Und auch hier sehen Sie
+
+129
+00:17:18,760 --> 00:17:22,240
+einen Unterschied zwischen Männern und Frauen.
+
+130
+00:17:22,240 --> 00:17:26,160
+Ich möchte das so zusammenfassen. Frauen haben
+
+131
+00:17:26,160 --> 00:17:33,060
+mehr Lebensjahre vor sich, aber auch vor allem Frauen sind dann im hohen Lebensalter
+
+132
+00:17:33,060 --> 00:17:45,340
+mehr pflegebedürftig als Männer. Also wenn Sie sich das anschauen, die unterste Zeile, das betrifft 90-jährige Personen oder Ältere, das sind fast alle der weiblichen Personen
+
+133
+00:17:45,340 --> 00:17:50,680
+in irgendeiner Weise abhängig von Hilfe. Bei Männern ist es etwas weniger.
+
+134
+00:17:50,680 --> 00:18:02,940
+Also wir können die Augen nicht davor verschließen, dass es natürlich erstrebenswert ist, für uns alle möglichst hochbetagt zu werden, dass aber mit dem Alter Einschränkungen auftreten, für
+
+135
+00:18:02,940 --> 00:18:15,260
+die wir irgendwie eine Antwort und eine Lösung finden müssen. Es gibt schon gute Angebote, aber mit der Zahl der Individuen, die nun ein solches Alter erreichen, gibt es eben auch die Überlegung,
+
+136
+00:18:15,260 --> 00:18:27,680
+gut, wir müssen vielleicht noch mehr gegensteuern, versuchen, möglichst lange gesund zu leben, um eben gesunde Lebensjahre zu gewinnen und nicht kranke Lebensjahre.
+
+137
+00:18:27,680 --> 00:18:33,359
+Das wäre so diese Hoffnung, das eigentlich die Longevity ausdrückt.
+
+138
+00:18:33,359 --> 00:18:35,620
+Die Longevity bedeutet,
+
+139
+00:18:35,620 --> 00:18:41,700
+wir möchten mehr Lebensjahre gewinnen und zwar in Gesundheit, nicht in Krankheit.
+
+140
+00:18:41,700 --> 00:18:45,740
+Das wäre die große Hoffnung der Longevity,
+
+141
+00:18:45,740 --> 00:18:52,720
+die man als medizinisch übersetzte besonders starke Prävention bezeichnen könnte.
+
+142
+00:18:52,720 --> 00:19:04,080
+Also es wäre eine Hoffnung, nicht nur die Zahl der Lebensjahre zu erhöhen, sondern dabei eben nicht kranke Lebensjahre zu gewinnen, sondern gesunde Lebensjahre.
+
+143
+00:19:04,080 --> 00:19:10,339
+Und was kann ich Ihnen jetzt konkret da an die Hand geben zum jetzigen Zeitpunkt?
+
+144
+00:19:10,339 --> 00:19:18,740
+Natürlich, der Jungbrunnen wäre das Einfachste. Lucas Cranach kommt ja hier aus der Gegend, deswegen zeige ich besonders gern dieses Bild.
+
+145
+00:19:18,740 --> 00:19:26,979
+Wäre natürlich toll, wenn wir da einfach mal so ein Bad nehmen und kommen dann wieder im jugendlichen Phänotyp wieder raus.
+
+146
+00:19:26,979 --> 00:19:35,599
+Diese Hoffnung nährt natürlich auch diese ganze Longevity-Szene, dass wir irgendetwas finden, irgendwas ganz Einfaches.
+
+147
+00:19:35,599 --> 00:19:44,939
+Eine Tablette vielleicht oder irgendwas, was uns das dann ermöglicht, wieder den jugendlichen Drive zurückzubekommen.
+
+148
+00:19:44,939 --> 00:19:56,679
+Und diese Person, die kennt vielleicht der eine oder andere, es ist ein bekannter Influencer auf dem Gebiet namens Bryan Johnson, der sein ganzes Leben danach ausrichtet, möglichst gesund zu bleiben.
+
+149
+00:19:56,679 --> 00:20:09,199
+Das ist ein ganz interessantes Einzelexperiment. Er lässt also die Weltbevölkerung an seinen Ritualen und auch seinen Erfolgen teilhaben, macht auch vieles richtig, ist ein super fitter
+
+150
+00:20:09,199 --> 00:20:16,699
+Mensch, der alles Mögliche ausprobiert, um eben sein biologisches Alter möglichst sogar zurückzudrehen.
+
+151
+00:20:16,699 --> 00:20:27,199
+Auf dieser Welle schwimmen natürlich ganz viele auch Tech-Unternehmer, die so ein bisschen diesem Machbarkeitsglauben erliegen, zu sagen, das muss doch machbar sein.
+
+152
+00:20:27,199 --> 00:20:34,020
+Ich kann doch auch ein technisches Gerät reparieren oder verbessern. Das muss doch bei der Biologie auch funktionieren.
+
+153
+00:20:34,020 --> 00:20:46,500
+Deswegen, diese Herrschaften, die sind nun ja auch den meisten von Ihnen bekannt. Zum Beispiel hier Larry Page, das ist der Gründer der Suchmaschine Google, der eine Firma unterstützt, die sich eben beschäftigt mit Alterns
+
+154
+00:20:46,500 --> 00:20:52,780
+oder Verjüngungsforschung. Ganz rechts ist Herr Bezos, der Amazon gegründet hat.
+
+155
+00:20:52,780 --> 00:20:57,859
+Auch hier gibt es Bestrebungen mit einer Firma, um da weiterzukommen.
+
+156
+00:20:57,859 --> 00:21:10,359
+Also das sind so natürlich die ganz bekannten Namen in der Longevity-Szene, die auch mit entsprechenden Ressourcen versuchen, dieses Feld durchaus auch wissenschaftlich voranzutreiben.
+
+157
+00:21:10,359 --> 00:21:17,060
+Das finde ich spannend und es gibt auch in Deutschland sehr spannende Projekte zur Alternsforschung.
+
+158
+00:21:17,060 --> 00:21:27,800
+Aber meine Aufgabe ist Ihnen ja jetzt mal zu sagen, was kann ich hier und jetzt wirklich schon Ihnen persönlich anempfehlen.
+
+159
+00:21:27,800 --> 00:21:36,400
+Und für mich persönlich als Altersmediziner steht eben die Vermeidung von Alterskrankheiten im Vordergrund.
+
+160
+00:21:36,400 --> 00:21:48,620
+Und da möchte ich mal vier Themen herausgreifen, von denen ich glaube, dass jeder von Ihnen ein bisschen zumindest in der Hand hat, gegenzuarbeiten und was dagegen zu tun, nämlich Herz-Kreislauf-
+
+161
+00:21:48,620 --> 00:21:52,679
+Erkrankungen, Muskelschwund und Gebrechlichkeit,
+
+162
+00:21:52,679 --> 00:21:55,620
+Knochenschwund und Demenz.
+
+163
+00:21:55,620 --> 00:22:03,719
+All das ist kein schicksalshafter Prozess des Alterns, sondern bis zu einem gewissen Grad hat jeder die Chance, hier gegenzusteuern.
+
+164
+00:22:03,719 --> 00:22:09,380
+Und zu diesen vier Krankheitsbildern möchte ich Ihnen jetzt im Einzelnen etwas berichten.
+
+165
+00:22:09,380 --> 00:22:15,440
+Fangen wir mit den Herz-Kreislauf-Erkrankungen an. Ja, das ist eigentlich schon die ganze Message.
+
+166
+00:22:15,440 --> 00:22:27,819
+Das sind die sogenannten Life's Essential 8, also die acht Empfehlungen der amerikanischen Kardiologengesellschaft, was man tun kann, um die Herz-Kreislauf-Gesundheit zu befördern.
+
+167
+00:22:27,819 --> 00:22:34,400
+Da ist nichts Spektakuläres dabei, sondern das ist ganz konventionelle Medizin.
+
+168
+00:22:34,400 --> 00:22:41,640
+Fängt damit an, dass man bestimmte schädliche Dinge vermeidet, da also zum Beispiel kein Tabakkonsum.
+
+169
+00:22:41,640 --> 00:22:48,880
+Das Zweite ist natürlich eine Basis gesunder Schlaf, gesunde Ernährung, körperliche Bewegung.
+
+170
+00:22:48,880 --> 00:22:58,760
+Und dann kommen die sogenannten Big Five, also die fünf wichtigen kardiovaskulären Risikofaktoren, die es zu vermeiden gilt.
+
+171
+00:22:58,760 --> 00:23:10,400
+Und die sind Ihnen wahrscheinlich allen geläufig, also das wäre sowas wie Bluthochdruck, Blutzucker, Cholesterin und Gewichtskontrolle.
+
+172
+00:23:10,400 --> 00:23:16,100
+Und letztendlich geht es darum, diese Risikofaktoren zu managen.
+
+173
+00:23:16,100 --> 00:23:26,440
+Also Tabakkonsum ist der fünfte, der Big Five zu vermeiden. Also eigentlich ist das eine ganz konventionelle, gut etablierte medizinische Strategie.
+
+174
+00:23:26,440 --> 00:23:28,460
+Und
+
+175
+00:23:28,460 --> 00:23:36,140
+nicht nur Ihre Herzgesundheit können Sie damit adressieren, sondern eben auch zum Beispiel die Gesundheit des Gehirns.
+
+176
+00:23:36,140 --> 00:23:47,660
+Wir haben gelernt in den letzten Jahren, dass die Gefäßgesundheit auch einen Einfluss hat auf zum Beispiel so etwas wie Demenzentwicklung.
+
+177
+00:23:47,660 --> 00:23:55,240
+Also wenn Sie es schaffen, mit 50 Jahren Ihren Blutdruck in etwa in einem normalen Bereich zu halten,
+
+178
+00:23:55,240 --> 00:24:00,140
+haben Sie 30 Jahre später ein geringeres Demenzrisiko.
+
+179
+00:24:00,140 --> 00:24:05,120
+Diese Systeme sind so miteinander verwoben, dass sie auch bei
+
+180
+00:24:05,120 --> 00:24:11,500
+konventioneller kardiovaskulärer Prävention ihrem gesamten Körper etwas Gutes tun.
+
+181
+00:24:11,500 --> 00:24:24,359
+Vielleicht gucken Sie sich mal das an. Es gibt sogenannte Risikoscores, die im Netz frei verfügbar sind, wo jeder sein eigenes individuelles Risiko innerhalb
+
+182
+00:24:24,359 --> 00:24:30,339
+der nächsten 10 Jahre ein Herz-Kreislauf-Ereignis zu erleiden ausrechnen kann.
+
+183
+00:24:30,339 --> 00:24:35,039
+Und zwar sind das ganz einfache Zahlen, die Sie hier eingeben können.
+
+184
+00:24:35,039 --> 00:24:44,199
+Es sind also die Frage, wie alt sind Sie, wie ist Ihr Cholesterin, wie ist Ihr HDL-Cholesterin, Ihr systolischer Blutdruck, rauchen Sie ja oder nein, sind Sie männlich oder weiblich?
+
+185
+00:24:44,199 --> 00:24:56,240
+Und dann mit einer relativen Präzision kriegen Sie dann ein Risiko gespiegelt, wie hoch Ihr persönliches Risiko ist, in den nächsten 10 Jahren ein Herz-Kreislauf-Ereignis
+
+186
+00:24:56,240 --> 00:25:08,660
+zu erleiden. Also vielleicht sollte das jeder mal für sich ausprobieren. Es sind wirklich ganz einfache Messwerte, die auch jeder Arzt Ihnen anbieten kann, die Sie hier eingeben
+
+187
+00:25:08,660 --> 00:25:11,039
+müssen.
+
+188
+00:25:11,039 --> 00:25:20,099
+Nochmal ein Punkt zur älteren Bevölkerung. Ich erlebe es leider ganz oft, dass so die Haltung entsteht, naja,
+
+189
+00:25:20,099 --> 00:25:27,059
+ich bin doch jetzt schon 70 Jahre alt, ich bin doch jetzt schon 75. Rentiert sich denn das für mich überhaupt noch?
+
+190
+00:25:27,059 --> 00:25:35,479
+Soll ich jetzt denn noch anfangen, meine Cholesterinwerte zu senken und eine Tablette einnehmen dazu oder meinen Blutdruck zu senken?
+
+191
+00:25:35,479 --> 00:25:45,499
+Ist doch schon alles gelaufen und da möchte ich klar sagen, falsch, es ist nicht zu spät und deswegen positionieren sich auch die Leitlinien entsprechend.
+
+192
+00:25:45,499 --> 00:25:57,539
+Und es gab auch gerade auf dem Europäischen Kardiologenkongress eine Studie, die sehr wohl gezeigt hat, dass man auch bei über 70-Jährigen, die vielleicht förmlich noch gesund sind, etwas Gutes
+
+193
+00:25:57,539 --> 00:26:09,859
+bewirken kann, wenn man mit einem Cholesterinsenker beginnt. Also, es wäre so etwas, was ich wirklich auch als meine Mission Ihnen mitteilen möchte.
+
+194
+00:26:09,859 --> 00:26:21,899
+Es darf keinen therapeutischen Nihilismus geben im Alter. Auch ältere Menschen haben sehr wohl einen Benefit von der Präventivmedizin, so
+
+195
+00:26:21,899 --> 00:26:24,499
+wie sie von unserer Seite
+
+196
+00:26:24,499 --> 00:26:36,619
+angeboten wird. Ich möchte Sie also durchaus ersuchen, durchaus auch mit Ihren Ärzten und mit Ihren Ärztinnen Kontakt zu suchen und Ihr eigenes Risikoprofil mal ermitteln.
+
+197
+00:26:36,619 --> 00:26:41,399
+Gut, Herz-Kreislauf-Erkrankungen, ich möchte nochmal diesen Spot ganz kurz zusammenfassen.
+
+198
+00:26:41,399 --> 00:26:51,179
+Es sind relativ einfache Faktoren, die hier eine große Wirkung haben auf die allgemeine kardiovaskuläre Gesundheit und drüber hinaus.
+
+199
+00:26:51,179 --> 00:26:57,659
+Und diese sind behandelbar und manageable, wie man in England sagen würde.
+
+200
+00:26:57,659 --> 00:27:02,519
+Kommen wir zum zweiten Thema. Frailty und Sarkopenie. Was heißt das?
+
+201
+00:27:02,519 --> 00:27:11,079
+Das sind Termini aus der Medizin. Frailty heißt sowas wie Gebrechlichkeit, Hinfälligkeit und Sarkopenie ist der Muskelschwund.
+
+202
+00:27:11,079 --> 00:27:13,539
+Und das will ich kurz einführen.
+
+203
+00:27:13,539 --> 00:27:21,359
+So, also wenn Sie so einen ganz hochbetagten Menschen auf sich zukommen sehen, würden Sie instinktiv erkennen, sie oder er ist gebrechlich.
+
+204
+00:27:21,359 --> 00:27:30,419
+Also diese verlangsamte Gangart, vielleicht die Erschöpfbarkeit, die körperliche Schwäche, all das sind Ausdruck einer Gebrechlichkeit.
+
+205
+00:27:30,419 --> 00:27:37,259
+Das ist so das Kardinalsyndrom in der Altersmedizin, mit dem wir hier zu tun haben.
+
+206
+00:27:37,259 --> 00:27:44,379
+Und wo auch wir sagen, bitte nicht kapitulieren vor dieser Gebrechlichkeit, auch hier können wir was tun.
+
+207
+00:27:44,379 --> 00:27:50,359
+Und zwar sowohl in der Prävention, in der Vorbeugung, als auch in der Behandlung.
+
+208
+00:27:50,359 --> 00:28:03,879
+Also ich selber bin ja in der Geriatrie tätig und wir erleben das oft, dass wir wirklich relativ immobile Personen zum Beispiel bekommen nach einer langen Behandlung auf der Intensivstation.
+
+209
+00:28:03,879 --> 00:28:08,199
+Und ein paar Wochen später verlassen sie zu Fuß wieder das Krankenhaus.
+
+210
+00:28:08,199 --> 00:28:19,579
+Das sind schöne Erfolge der Altersmedizin. Und deswegen, auch das ist nicht schicksalshaft Teil des normalen Alterungsprozesses, sondern wir können gegensteuern.
+
+211
+00:28:19,579 --> 00:28:31,219
+Aber hier helfen leider keine Tabletten, sondern das geht wirklich nur mit eigenem Einsatz, mit Kraft-, Ausdauertraining, Gleichgewichtsübungen, auch Ernährungsanpassung.
+
+212
+00:28:31,219 --> 00:28:40,459
+Also das ist wirklich eine aktive Arbeit, die der Einzelne vielleicht mit Unterstützung leisten müsste, um hier gegenzusteuern.
+
+213
+00:28:40,459 --> 00:28:49,599
+Diese Gebrechlichkeit, das möchte ich Sie bitten, auch mitzunehmen. Da rentiert es sich wirklich, lebenslang auch zu üben.
+
+214
+00:28:49,599 --> 00:28:57,279
+Es ist natürlich einfacher gesagt als getan. Auch hier bitte, es ist nie zu spät, anzufangen.
+
+215
+00:28:57,279 --> 00:29:08,719
+Es muss natürlich für einen älteren Menschen, der vielleicht nicht mehr so leicht aus der eigenen Häuslichkeit rauskommt, auch irgendwie ein Weg aufgezeigt werden, wie sowas im Alltag funktionieren kann.
+
+216
+00:29:08,719 --> 00:29:18,859
+Und da gibt es zum Beispiel entsprechende Broschüren des Deutschen Turnerbunds zum Beispiel für Übungen, die zu Hause in der eigenen Häuslichkeit gemacht werden können.
+
+217
+00:29:18,859 --> 00:29:31,099
+Es gibt auch auf der Homepage des Bundesgesundheitsministeriums einen Link zu der Plattform IN FORM, wo eben auch einzelne Übungen für ältere Menschen
+
+218
+00:29:31,099 --> 00:29:38,019
+dargestellt sind. Also so allgemeine Appelle, ja machen Sie mal mehr Sport und essen Sie ein bisschen mehr Eiweiß.
+
+219
+00:29:38,019 --> 00:29:44,459
+Das muss natürlich für den alten Menschen auf seine Lebenswirklichkeit hin angepasst werden.
+
+220
+00:29:44,459 --> 00:29:54,779
+Also Gebrechlichkeit hier nochmal, wie kann man das erfassen? Ärztlicherseits, da gibt es solche Skalen und auch hier, wie gesagt, nicht aufgeben.
+
+221
+00:29:54,779 --> 00:29:59,839
+Es ist ein bestimmtes Maß an Vorbeugung bzw.
+
+222
+00:29:59,839 --> 00:30:04,439
+auch zurückdrehender Gebrechlichkeit möglich.
+
+223
+00:30:04,439 --> 00:30:16,699
+Gebrechlichkeit ist nicht dasselbe wie Muskelschwund. Sie sehen hier so den Arm einer hochbetagten Dame und Sie erkennen schon, wie wenig Muskulatur zum Teil im hohen
+
+224
+00:30:16,699 --> 00:30:28,339
+Alter noch übrig ist. Das ist schon zum Teil erschreckend. Wir sehen zum Beispiel hier zwischen den Fingern und Handwurzeln diese eingesunkenen Stellen.
+
+225
+00:30:28,339 --> 00:30:36,639
+Da ist einfach nicht mehr viel Muskulatur da. Das ist Teil des physiologischen Alterungsprozesses, ist der Muskelschwund.
+
+226
+00:30:36,639 --> 00:30:48,879
+Und auch hier kann man bis zu einem gewissen Grad gegensteuern. Eigentlich ist das eine relativ neue Erkenntnis, dass auch die Muskulatur in den Kanon
+
+227
+00:30:48,879 --> 00:31:01,499
+der internistischen Erkrankungen reinzählt. Wir selber in unserer Forschungsgruppe beschäftigen uns auch damit, wie wir diese Muskulatur aufbauen können, was für eine Verbindung besteht zwischen Muskulatur und Gehirn
+
+228
+00:31:01,499 --> 00:31:10,519
+zum Beispiel. Auch da gibt es Verbindungen, sodass, wenn Sie Ihre Muskeln beüben, Sie Ihrem ganzen Körper was Gutes tun, sogar Ihrem Gehirn.
+
+229
+00:31:10,519 --> 00:31:21,919
+Auch hier nochmal die Empfehlungen, die man ausspricht zum jetzigen Zeitpunkt, was man tun kann zur Vorbeugung gegen den Muskelschwund und die Gebrechlichkeit.
+
+230
+00:31:21,919 --> 00:31:24,739
+Und Sie sehen, das ist eben dann wirklich
+
+231
+00:31:24,739 --> 00:31:29,599
+multimodales Training, also Krafttraining bzw.
+
+232
+00:31:29,599 --> 00:31:37,279
+Ausdauertraining. Etwas mehr Eiweiß in der Ernährung wird bei den älteren Menschen gemeinhin empfohlen.
+
+233
+00:31:37,279 --> 00:31:46,219
+Ausnahme bei nierenerkrankten Personen muss man da vorsichtig sein, aber gemeinhin wird bei älteren Menschen etwas mehr Eiweiß in der Nahrung empfohlen.
+
+234
+00:31:46,219 --> 00:31:54,719
+Und natürlich bei einem Mangel an Vitamin D zum Beispiel, dem Sonnenvitamin, sollte man diesen Vitamin-D-Mangel ersetzen.
+
+235
+00:31:54,719 --> 00:32:02,139
+Das ist das, was man momentan in der Hand hat, um diese Komponente der Gesundheit im Alter zu erhalten.
+
+236
+00:32:02,139 --> 00:32:07,759
+Also die Muskelgesundheit und ein Vermeiden von Gebrechlichkeit.
+
+237
+00:32:07,759 --> 00:32:14,939
+Jetzt sind wir schon beim Thema Osteoporose. Osteoporose bedeutet ja Knochenschwund.
+
+238
+00:32:14,939 --> 00:32:21,379
+Auch das ist etwas, was eine Krux des alten Daseins ist, vor allem bei Frauen.
+
+239
+00:32:21,379 --> 00:32:32,499
+Tritt das ein paar Jahre früher auf als bei Männern. In der Regel nach der Menopause fängt bei der Frau ein beschleunigter Schwund an Knochensubstanz an.
+
+240
+00:32:32,499 --> 00:32:42,419
+Und es gibt so ein paar typische Zeichen: so ältere Frauen, die so einen kleinen, wie man sagt, Witwenbuckel haben, so etwas zusammengesunken erscheinen.
+
+241
+00:32:42,419 --> 00:32:52,699
+Das zeigt eben, dass es schon spontane Frakturen gab in den Wirbelkörpern, sodass man insgesamt so etwas zusammengesunken wirkt.
+
+242
+00:32:52,699 --> 00:32:58,779
+Auch hier, Osteoporose kommt unweigerlich bei jedem mit dem Alter.
+
+243
+00:32:58,779 --> 00:33:02,859
+Also der Knochenschwund ist Teil unseres Alterungsprozesses,
+
+244
+00:33:02,859 --> 00:33:12,039
+aber auch hier haben wir eine Chance, ein bisschen gegenzusteuern. Und zwar durch ebenfalls relativ einfache Maßnahmen.
+
+245
+00:33:12,039 --> 00:33:14,959
+Hier gehört zum Beispiel dazu,
+
+246
+00:33:14,959 --> 00:33:23,559
+mehr Kalzium in der Ernährung zuzuführen, zum Beispiel eben mit kalziumhaltigen Mineralwässern oder mit Milchprodukten.
+
+247
+00:33:23,559 --> 00:33:27,679
+Käse zum Beispiel enthält viel Kalzium.
+
+248
+00:33:27,679 --> 00:33:36,299
+Man kann natürlich auch durch Bekräftigung der Muskulatur gleichzeitig die Knochengesundheit fördern.
+
+249
+00:33:36,299 --> 00:33:44,239
+Also mit etwas Krafttraining tun Sie nicht nur Ihren Muskeln etwas Gutes, sondern eben auch Ihren Knochen.
+
+250
+00:33:44,239 --> 00:33:57,039
+Und insofern ist auch das nicht einfach mit einer Tablette zu lösen, sondern erfordert einen persönlichen Ansatz
+
+251
+00:33:57,039 --> 00:34:00,139
+des Managements der eigenen Gesundheit.
+
+252
+00:34:00,139 --> 00:34:05,199
+Warum ist das wichtig? Warum soll ich dem Knochenschwund vorbeugen?
+
+253
+00:34:05,199 --> 00:34:11,399
+Und das, was wir in der Altersmedizin wirklich fürchten, ist dieses Frakturrisiko.
+
+254
+00:34:11,399 --> 00:34:17,099
+Das heißt also die Zahl der Knochenbrüche, die dann im Alter auftreten.
+
+255
+00:34:17,099 --> 00:34:30,159
+Also da haben Frauen die schlechteren Karten. Bei Frauen tritt dieser Knochenschwund die Osteoporose früher auf und deswegen kommt es auch früher und häufiger schon zu osteoporotischen
+
+256
+00:34:30,159 --> 00:34:42,239
+Frakturen, Knochenbrüchen. Das ist keine Bagatelle, also wenn sich ein 20-Jähriger beim Skifahren den Knochen bricht, heilt das in der Regel folgenlos aus,
+
+257
+00:34:42,239 --> 00:34:51,279
+wenn es richtig behandelt wird. Bei älteren Menschen, die zum Beispiel in der Häuslichkeit stürzen und sich eine Schenkelhalsfraktur zuziehen,
+
+258
+00:34:51,279 --> 00:34:57,799
+ist das ein lebensbedrohlicher Vorfall, der eben dann zu einer Kette von Folgekomplikationen führen kann.
+
+259
+00:34:57,799 --> 00:35:02,499
+Deswegen auch hier Prävention ist das Nonplusultra.
+
+260
+00:35:02,499 --> 00:35:08,720
+Investieren Sie in Ihre Knochen und Muskelgesundheit, Ihr Körper wird es Ihnen danken.
+
+261
+00:35:08,720 --> 00:35:16,639
+Und schon bin ich beim vierten und letzten Thema, der Demenz. Auch das ein ganz großes Angstthema für die meisten Menschen.
+
+262
+00:35:16,639 --> 00:35:26,559
+Vollkommen klar kennt jeder in seinem Umfeld vielleicht demenzerkrankte Menschen und kann erkennen, wie das die Lebensqualität aller Beteiligten beeinträchtigt.
+
+263
+00:35:26,559 --> 00:35:36,959
+Und es ist die Erkenntnis der letzten Jahrzehnte, dass man auch bei der Demenz selber zumindest zum Teil vorbeugen kann.
+
+264
+00:35:36,959 --> 00:35:39,039
+Und wie kann das gehen?
+
+265
+00:35:39,039 --> 00:35:43,299
+Zunächst mal auch hier nochmal ein Gender-Aspekt.
+
+266
+00:35:43,299 --> 00:35:52,199
+Frauen haben ein höheres Demenzrisiko altersbezogen als Männer, das ist ganz interessant, hängt möglicherweise auch mit hormonellen Faktoren zusammen.
+
+267
+00:35:52,199 --> 00:36:00,199
+Auch hier, Frauen leben länger, haben aber dann oft die höhere Krankheitslast im Alter zu tragen als Männer.
+
+268
+00:36:00,199 --> 00:36:10,579
+Ja, was kann ich jetzt oder was können Sie alle persönlich tun, um Ihr persönliches Demenzrisiko zu mindern?
+
+269
+00:36:10,579 --> 00:36:22,259
+Und was ich Ihnen hier zeige, ist eine sehr, sehr bekannte Veröffentlichung einer Kommission, die sich damit beschäftigt hat, Dementia Prevention.
+
+270
+00:36:22,259 --> 00:36:32,819
+Das heißt also, die haben weltweit alle Informationen zusammengeführt, um eine Empfehlung auszusprechen, was der Einzelne tun kann, um sein Demenzrisiko zu senken.
+
+271
+00:36:32,819 --> 00:36:39,459
+Und das ist die dritte dieser Publikationen aus dieser Gruppe heraus, aus dem Jahr 2024.
+
+272
+00:36:39,459 --> 00:36:50,779
+Und tatsächlich kommen diese Kollegen und Forscher zu der Meinung, 45 % der Fälle an Demenz wären eigentlich irgendwie noch modulierbar.
+
+273
+00:36:50,779 --> 00:36:56,639
+Man hätte noch eine Chance gehabt, was gegenzusteuern. Und wodurch?
+
+274
+00:36:56,639 --> 00:37:06,079
+Das sind 14 Faktoren. Und Sie sehen, ich komme auf das zurück, was ich am Anfang gesagt habe, ganz viel Herz-Kreislauf-Gesundheit ist dabei.
+
+275
+00:37:06,079 --> 00:37:18,919
+Also das, was ich Ihnen eingangs als die Big Five vorgestellt habe, die wesentlichen Risikofaktoren für die Gefäß- und Herzgesundheit, das sind Bluthochdruck,
+
+276
+00:37:18,919 --> 00:37:22,880
+das sind Cholesterinerhöhung, Diabetes,
+
+277
+00:37:22,880 --> 00:37:27,119
+auch Zigarettenkonsum, all das
+
+278
+00:37:27,119 --> 00:37:32,540
+hat eben auch einen Einfluss auf die Gehirngesundheit.
+
+279
+00:37:32,540 --> 00:37:42,419
+Man muss sich das so vorstellen, man kann sich das eigentlich schon herleiten: Die Gefäße sind ja überall im Körper und transportieren Substanzen in die Organe hinein.
+
+280
+00:37:42,419 --> 00:37:54,779
+Und diese nachgeschalteten Organe, die durch diese Blutversorgung dann auch möglicherweise mit beeinträchtigt werden, das kann man sich sehr gut vorstellen, dass eben auch eine Veränderung
+
+281
+00:37:54,779 --> 00:38:04,859
+der Herz-Kreislauf-Situation auch ungünstig wirkt auf das Gehirn, ein sehr stark durchblutetes Organ, was dann eben auch in Mitleidenschaft gezogen wird.
+
+282
+00:38:04,859 --> 00:38:12,859
+Das ist eines. Weitere Faktoren sind aber auch noch psychosoziale Faktoren.
+
+283
+00:38:12,859 --> 00:38:19,699
+Also Einsamkeit, soziale Isolation zum Beispiel oder auch psychiatrische Erkrankungen wie die Depression.
+
+284
+00:38:19,699 --> 00:38:27,099
+Das sind sehr klar herausgearbeitete Risikofaktoren für eine Demenzerkrankung.
+
+285
+00:38:27,099 --> 00:38:41,679
+Also wer es schafft, gesellig zu bleiben, Sozialkontakte zu pflegen, wer vielleicht auch das Glück hat, nicht depressiv zu sein, diese Personen haben ein geringeres Demenzrisiko.
+
+286
+00:38:41,679 --> 00:38:51,879
+Zu guter Letzt will ich aber noch bestimmte Dinge adressieren, die mit dem einzelnen Menschen nicht viel zu tun haben, sondern die letztendlich die Verhältnisprävention adressieren.
+
+287
+00:38:51,879 --> 00:39:00,159
+Also das, was das Gemeinwesen tun kann, um uns alle zu schützen. Wir unterscheiden ja die Verhaltensprävention von der Verhältnisprävention.
+
+288
+00:39:00,159 --> 00:39:04,439
+Also Verhaltensprävention ist das, was der Einzelne tun kann.
+
+289
+00:39:04,439 --> 00:39:12,899
+Verhältnisprävention ist das, was sozusagen das Gemeinwesen der Staat für uns tun kann, um unser aller Gesundheit zu befördern.
+
+290
+00:39:12,899 --> 00:39:20,279
+Und da finde ich es schon wichtig in dem Zusammenhang zum Beispiel, dass inzwischen auch Luftverschmutzung
+
+291
+00:39:20,279 --> 00:39:24,499
+als Risikofaktor für Demenz identifiziert ist.
+
+292
+00:39:24,499 --> 00:39:31,799
+Zum Beispiel Feinstaub. Feinstaub ist bei uns im Körper bis im Gehirn nachweisbar.
+
+293
+00:39:31,799 --> 00:39:36,639
+Also all das sind schon Dinge, die uns aufhorchen lassen sollten.
+
+294
+00:39:36,639 --> 00:39:42,819
+Wir müssen auch durchaus die Umwelt mit betrachten, in der wir uns befinden.
+
+295
+00:39:42,819 --> 00:39:44,179
+Und auch
+
+296
+00:39:44,179 --> 00:39:55,819
+hier Prävention bedeutet schon eine Aufgabe für jeden Einzelnen von uns, aber natürlich auch für die Rahmenbedingungen unseres Gemeinwesens.
+
+297
+00:39:55,819 --> 00:40:01,319
+So, ich bin schon fast am Ende meiner Ausführungen.
+
+298
+00:40:01,319 --> 00:40:05,919
+Frau Ohlendorf hatte mich am Anfang gefragt, warum ich die Altersmedizin so spannend finde.
+
+299
+00:40:05,919 --> 00:40:12,959
+Ja, die Altersmedizin ist sehr komplex. Jeder Patient ist sein eigener einzelner Fall.
+
+300
+00:40:12,959 --> 00:40:20,279
+Denn wir haben die medizinischen Probleme im Alter, die eben in eine komplexe Gemengelage hineinplatzen.
+
+301
+00:40:20,279 --> 00:40:32,839
+Ja, so ein Knochenbruch, habe ich gerade erzählt, bei einer 95-Jährigen sieht anders aus als ein 20-Jähriger, der sich eine Fraktur beim Skifahren zuzieht, denn wir haben es zu tun mit den
+
+302
+00:40:32,839 --> 00:40:44,338
+Organalterungsprozessen, die gleichzeitig zu dem medizinischen Problem da sind, die vorbestehenden chronischen Erkrankungen und darauf aufpfropfend auch diese Gebrechlichkeit.
+
+303
+00:40:44,338 --> 00:40:54,618
+All das ist so eine Gemengelage, die wir in der Altersmedizin adressieren, sodass wir für jeden Patienten, der zu uns kommt, einen eigenen Therapieplan entwickeln.
+
+304
+00:40:54,618 --> 00:41:03,018
+Und da sind viele Berufsgruppen beteiligt und wir nehmen uns da auch wirklich viel Zeit und versuchen, jedem Einzelnen gerecht zu werden.
+
+305
+00:41:03,018 --> 00:41:16,399
+Ja, ich möchte so ein bisschen bewerben, mein eigenes Fach an der Stelle. Die Geroscience, das ist die wissenschaftliche Seite auch der Altersmedizin, vertritt eben diese Auffassung.
+
+306
+00:41:16,399 --> 00:41:23,719
+Eigentlich ist Altern und nicht Alter, ich betone der biologische Alterungsprozess, ist der Hauptrisikofaktor.
+
+307
+00:41:23,719 --> 00:41:34,138
+Weil natürlich, wie ich Ihnen gezeigt habe, durch die biologische Alterung die Knochen weniger werden, die Muskeln weniger werden, die Gefäße steifer werden.
+
+308
+00:41:34,138 --> 00:41:38,238
+Eigentlich müssten wir eben schon, jetzt komme ich zur Longevity,
+
+309
+00:41:38,238 --> 00:41:45,638
+irgendwie sowas haben wie eine Magic Bullet, also eine ganz tolle Einzelsubstanz, die sagt, okay, wir behandeln das Altern.
+
+310
+00:41:45,638 --> 00:41:51,378
+Dann sind alle Krankheiten gleich mitbehandelt. Das ist so die große Hoffnung der Longevity.
+
+311
+00:41:51,378 --> 00:42:01,458
+Ich möchte das eher als Geroscience bezeichnen, also die Forschung, die sich damit beschäftigt, wie kann ich Alterung per se verlangsamen?
+
+312
+00:42:01,458 --> 00:42:15,059
+Und ganz zum Schluss möchte ich Ihnen so eine Vision mal zeigen, dass es inzwischen Versuche gibt, durchaus bereits in klinischen Studien, mit Medikamenten auch das Altern an sich zu behandeln.
+
+313
+00:42:15,059 --> 00:42:24,938
+Das wäre so ein bisschen wie der Lucas Cranach, Jungbrunnen, mein Gott, wäre das leicht. Statt dauernd Training und Ernährung und sonst was machen zu müssen, Tablette schlucken und wir altern nicht.
+
+314
+00:42:24,938 --> 00:42:37,698
+Ein Traum, so weit ist es leider nicht. Aber ich habe so die Hoffnung, dass in den nächsten Jahrzehnten durchaus was kommen kann, was zumindest den Alterungsprozess etwas verlangsamt.
+
+315
+00:42:37,698 --> 00:42:43,819
+Und Sie sehen hier so ein paar heiße Kandidaten, die momentan in klinischen Studien erforscht werden.
+
+316
+00:42:43,819 --> 00:42:53,698
+Und ganz viele Substanzen betreffen den Zuckerhaushalt, also nehmen Einfluss auf die Verarbeitung vom Zucker im Körper oder sind entzündungshemmend.
+
+317
+00:42:53,698 --> 00:42:59,479
+Das sind so die zwei Ansätze, die man so momentan im Wesentlichen untersucht.
+
+318
+00:42:59,479 --> 00:43:02,019
+Es gibt noch weitere,
+
+319
+00:43:02,019 --> 00:43:07,239
+Zum Beispiel hier GLP-1, das ist die sogenannte Schlankheitsabnehmspritze.
+
+320
+00:43:07,239 --> 00:43:18,858
+Von der hat man eben auch die Hoffnung, auch das ein Einfluss auf den Zuckerstoffwechsel, dass sie möglicherweise geeignet sein könnte, den Alterungsprozess per se hintanzuhalten.
+
+321
+00:43:18,858 --> 00:43:29,358
+Lassen Sie mich an der Stelle erstmal mein Fazit ziehen. Sie haben mich gefragt, was kann ich tun, um lange gesund zu leben.
+
+322
+00:43:29,358 --> 00:43:34,539
+Also, ich habe das versucht, in verschiedene Komponenten aufzutrennen.
+
+323
+00:43:34,539 --> 00:43:44,198
+Zunächst mal möchte ich nochmal sagen, es ist nie zu spät, mit Prävention zu beginnen, auch nicht bei über 70-Jährigen.
+
+324
+00:43:44,198 --> 00:43:56,838
+Im Gegenteil, gerade aus der Geriatrie kann ich Ihnen wirklich ganz erfreuliche Erfolgsgeschichten berichten, was noch möglich ist, auch bei Menschen über 70, Prävention von Herz-Kreislauf-Erkrankungen, Prävention
+
+325
+00:43:56,838 --> 00:44:05,258
+von Gebrechlichkeit, Prävention von Muskelschwund und Knochenschwund und auch Prävention von Demenzerkrankungen.
+
+326
+00:44:05,258 --> 00:44:10,858
+Das kann noch gelingen, auch bei Menschen, die bereits 70 oder älter sind.
+
+327
+00:44:10,858 --> 00:44:22,958
+Deswegen bitte nicht aufgeben, machen Sie das zu Ihrem Projekt, Ihre eigene Gesundheit zu managen und versuchen Sie hier gegenzusteuern durch die
+
+328
+00:44:22,958 --> 00:44:27,538
+Maßnahmen, die ich Ihnen ans Herz legen wollte.
+
+329
+00:44:27,538 --> 00:44:40,178
+Ich glaube, dass wir vieles, nicht alles selbst in der Hand haben, dass die Alterungsprozesse eben nur zum Teil genetisch bedingt sind und überwiegend eben durch Lebensumstände
+
+330
+00:44:40,178 --> 00:44:44,698
+dann mit moduliert werden. So habe ich versucht, Ihnen das darzustellen.
+
+331
+00:44:44,698 --> 00:44:53,458
+Ja, ich wäre jetzt erst mal am Ende meiner Ausführungen. Danke Ihnen für die Aufmerksamkeit und freue mich auch auf Ihre Kommentare dazu.
+
+332
+00:44:53,458 --> 00:45:02,158
+Dankeschön.
+
+333
+00:45:02,158 --> 00:45:09,478
+Vielen Dank. Frau Ursula Müller-Werdan war das für uns mit einem Vortrag zum Thema Longevity und was an diesem Hype dran ist.
+
+334
+00:45:09,478 --> 00:45:45,279
+Mein Name ist Katrin Ohlendorf. Ich bedanke mich sehr und freue mich sehr, dass Sie mit dabei waren.
+
+335
+00:45:45,279 --> 00:45:53,379
+Vielen Dank. In naher Zukunft aussterben. KI-Entwickler schlagen gerade Alarm, weil sie Angst haben, eine Art Superintelligenz zu schaffen.
+
+336
+00:45:53,379 --> 00:45:58,759
+Die meisten glauben, es gibt bei Super-KI und keine Menschen mehr. Künstliche Intelligenz.
+
+337
+00:45:58,759 --> 00:46:05,198
+Bisher ging es meistens um ChatGPT oder Arbeitsplätze. Aber jetzt ist KI Menschheitsthema.
+
+338
+00:46:05,198 --> 00:46:12,779
+The Security Council is called to order. The agenda for this meeting is artificial intelligence and international security.
+
+339
+00:46:12,779 --> 00:46:17,938
+Vor Superintelligenz und KI-Apokalypse haben einige schon lange gewarnt.
+
+340
+00:46:17,938 --> 00:46:22,839
+Wenn die Menschen sich jetzt einen Parkplatz bauen wollen und da ist ein Ameisennest.
+
+341
+00:46:22,839 --> 00:46:27,499
+Ja, scheiße für die Ameisen.
+
+342
+00:46:27,499 --> 00:46:32,519
+Andere können es kaum erwarten.
+
+343
+00:46:32,519 --> 00:46:36,918
+Dass diese KI zu einem Zeitalter des Überflusses für alle führen wird.
+
+344
+00:46:36,918 --> 00:46:41,319
+Künstliche Intelligenz ist Boom und Doom.
+
+345
+00:46:41,319 --> 00:46:46,759
+Und sie löst immer größeren Protest aus.
+
+346
+00:46:46,759 --> 00:46:49,819
+Es geht nämlich ums Grundsätzliche.
+
+347
+00:46:49,819 --> 00:46:54,698
+So auch in Tech Bro Topia. KI, Macht und Widerstand.
+
+348
+00:46:54,698 --> 00:46:57,398
+Wo fing das an mit KI?
+
+349
+00:46:57,398 --> 00:47:05,898
+Was meinen wir, wenn wir über KI sprechen? Was ist Superintelligenz?
+
+350
+00:47:05,898 --> 00:47:09,999
+Welches Mindset steht hinter KI? Was macht KI mit unserem Mindset?
+
+351
+00:47:09,999 --> 00:47:13,499
+Und wie viel Macht hat die Protestbewegung?
+
+352
+00:47:13,499 --> 00:47:27,768
+All das in Tech Bro Topia, Staffel 2. Sechs Folgen in der Deutschlandfunk-App.
