@@ -43,7 +43,7 @@ from typing import Iterable, Sequence
 # 1. ATHLETENSTATUS — Snapshot aus llm-knowledge/Laufen/Athletenstatus.md
 # =============================================================================
 
-STATUS_UPDATED = date(2026, 9, 29)
+STATUS_UPDATED = date(2026, 11, 29)
 STATUS_SOURCE = "llm-knowledge/Laufen/Athletenstatus.md"
 STATUS_MAX_AGE_DAYS = 56  # acht Wochen, siehe Coach-Prompt
 

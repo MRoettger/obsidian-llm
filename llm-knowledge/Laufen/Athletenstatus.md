@@ -2,8 +2,8 @@
 type: status
 tags: [laufen, status, steuerung]
 status: lebend
-updated: 2026-09-29
-naechste_revision: 2026-10-12
+updated: 2026-11-29
+naechste_revision: 2026-12-13
 ---
 
 # 📍 Athletenstatus
@@ -22,15 +22,17 @@ geholt. Methodik und Prinzipien stehen im Coach-Prompt, nicht hier.
 
 | | |
 |---|---|
-| **Nächster Wettkampf** | Advents-Aaseelauf Münster, So 29.11.2026, 10 km → [[Wettkampf 2026-11-29 Advents-Aaseelauf]] |
-| Charakter dort | **Standortbestimmung**, kein Taper, aber ernsthaft gelaufen |
+| **Nächster Wettkampf** | keiner angesetzt — nächster Fixpunkt Arrow Venloop, So 21.03.2027 |
 | **Saisonziel** | HM unter 1:20:00 → Arrow Venloop, So 21.03.2027, 14:00 Uhr |
 | Startplatz Venloop | **gesichert** (Stand 03.09.2026) |
-| Status des Ziels | vom Athleten am 13.09.2026 **bewusst bestätigt** trotz Prognoselücke — siehe unten |
+| Status des Ziels | vom Athleten am 13.09.2026 **bewusst bestätigt** trotz Prognoselücke — siehe unten. **Seit 29.11.2026 offen zur Neubewertung im Januar** (siehe Prüfpunkte) |
 | Erledigt | Wecker-28 Münster 13.09.2026: **2:02:21** (27,92 km, 4:23/km) |
+| Erledigt | Advents-Aaseelauf 29.11.2026: **47:27** über 9,0 km (5:15/km), HF 138, RPE 3/10 — **als lockerer Lauf, kein Testwert** |
 
 > Sub-1:20 ist ambitioniert über den aktuellen Stand hinaus. Der Athlet hält daran fest,
-> der Plan wird entsprechend aggressiv aufgesetzt (Umfang 85 km Peak + Krafttraining).
+> der Plan wurde entsprechend aggressiv aufgesetzt (Umfang 85 km Peak + Krafttraining).
+> **Seit 29.11.2026 nicht mehr aktuell:** Der Aufbau startet wieder bei 28 km/Woche,
+> die Zielentscheidung fällt im Januar 2027 (siehe Neubaseline).
 > Die Entscheidung, ob das Ziel gehalten oder korrigiert wird, fällt an den beiden
 > Prüfpunkten unten — nicht nach Gefühl und nicht kurz vor dem Rennen.
 
@@ -38,7 +40,7 @@ geholt. Methodik und Prinzipien stehen im Coach-Prompt, nicht hier.
 
 | Datum | Test | On-Track | Korrektur wenn verfehlt |
 |---|---|---|---|
-| 29.11.2026 | Aaseelauf 10 km | **< 38:30** | > 39:30 → Zielzeit auf 1:23–1:24 |
+| 29.11.2026 | Aaseelauf 10 km | **nicht gemessen** — als lockerer Lauf absolviert (47:27, HF 138, RPE 3), kein Testwert. Nachholung als 10-km-Zeitfahren frühestens KW 51 | offen, Entscheidung Januar 2027 |
 | Mitte Feb 2027 | 15 km @ HM-Tempo | 3:50/km bei HF < 160 | Zielzeit nach tatsächlicher Pace |
 
 Referenz: echte Sub-1:20-Form ≈ 36:15 über 10 km. Im November noch nicht nötig, aber
@@ -143,16 +145,22 @@ unter 3 %.
 | KW 35 (24.–30.08.) | ~57 | Peak-Longrun 24 km |
 | KW 36 (31.08.–06.09.) | ~32 | Entlastung |
 | KW 37 (07.–13.09.) | ~47 | inkl. Wettkampf 28 km |
+| KW 38–44 | 21–30 | Wiedereinstieg nach Infektion, dann Übergang |
+| KW 45 (02.–08.11.) | 0 | Reise |
+| KW 46 (09.–15.11.) | 7,6 | Reise |
+| KW 47 (16.–22.11.) | 27,3 | 3 Läufe, alle locker |
+| KW 48 (23.–29.11.) | 27,9 | 3 Läufe inkl. Aaseelauf (locker) |
 
 **Limitierend ist nicht das Herz-Kreislauf-System**, sondern Knochen, Sehnen und
 Bindegewebe — am 13.09. erstmals direkt gemessen (Schrittlängen-Drift). Radfahren baut
 aerob auf, aber nicht strukturell.
 
-**Verfügbarkeit: 6 Lauftage/Woche** (bestätigt 03.09.2026). Der Aufbau läuft **über
+**Verfügbarkeit: 6 Lauftage/Woche** (bestätigt 03.09.2026) — **real seit Oktober: 3–4**
+(siehe Neubaseline unten; die 6 Tage sind Ziel, nicht Basis). Der Aufbau läuft **über
 Frequenz, nicht über längere Bestandsläufe** — bei 70 km sind das ~12 km im Schnitt.
 Kein Einzellauf über 24 km bis zum Venloop-Taper.
 
-### Umfangsrampe zum Venloop (beschlossen 13.09.2026)
+### Umfangsrampe zum Venloop (beschlossen 13.09.2026 — **seit 29.11.2026 ausgesetzt**)
 
 Der Athlet hat höhere Umfänge ausdrücklich freigegeben. Die bisherige Decke von
 3 Wochen ≥ 60 km wird bewusst durchbrochen.
@@ -166,7 +174,22 @@ Der Athlet hat höhere Umfänge ausdrücklich freigegeben. Die bisherige Decke v
 | 42 | 58 | |
 | 43 | **64** | erste neue Stufe |
 | 44 | 48 | Entlastung |
-| ab 45 | offen | Neubewertung zur Revision 12.10.2026. Ursprünglich 68–88 mit Peak 88 (KW 43–KW 11/27) |
+| ab 45 | ~~offen~~ **aufgehoben** | siehe „Neubaseline 29.11.2026" unten |
+
+> **Neubaseline 29.11.2026 — Rampe ausgesetzt.** Die Stufen ab KW 45 wurden nie
+> gelaufen. Real seit Mitte Oktober: 0–28 km pro Woche, 1–3 Läufe, **keine
+> Qualitätseinheit seit dem 26.09.**, kein Long Run über 10 km. Ursache laut Athlet:
+> Reisen/Dienstreisen, keine Beschwerden. CTL 29.11.: **17,1** (25.10. noch 20,1).
+> Ruhepuls 44–48, unauffällig; Schlaf zuletzt häufig unter 6 h.
+>
+> **Aktuelle Basis: ~28 km/Woche aus 3 Läufen.** Aufbau ab KW 49 wieder stufenweise,
+> Ausgangspunkt 28 km, ein neuer Reiz pro Woche, Entlastung jede vierte Woche.
+> Die alte 6-Tage-Basis und die Stufen 50–64 km sind erst wieder erreichbar, wenn
+> vier Wochen sauber stehen — sie sind kein Startpunkt.
+>
+> **Folge für das Ziel:** Sub-1:20 ist von CTL 17 und 28 km/Woche bei 16 Wochen
+> Restzeit nicht belegbar. Der Athlet hält das Ziel bis zur Neubewertung im Januar;
+> bis dahin wird aufgebaut, nicht am Ziel gearbeitet.
 
 **Warum kein zahmer Wiederaufbau:** Die 10-%-Regel gilt für Neuland, nicht für Umfänge,
 die vor vier Wochen nachweislich vertragen wurden. Das echte Neuland beginnt bei 64 km.
@@ -303,6 +326,9 @@ Größe, die im 28er weggebrochen ist. Reiner Kraftaufbau leistet das nicht.
 | 13.09.2026 | Ruhepuls vereinheitlicht: Normalbereich **44–49**, Alarmschwelle 52. Vorher standen 44–50 und 44–49 nebeneinander in derselben Datei. |
 | 29.09.2026 | **Leichte Infektion 21.–29.09., KW 39 ausgefallen (0 von 50 km).** Drei Schlüsseleinheiten verpasst, nicht nachgeholt. Umfangsrampe um zwei Wochen verschoben: KW 40 = 38, 41 = 50, 42 = 58, 43 = 64, 44 = 48, ab KW 45 offen bis zur Revision 12.10. Prüfpunkt 38:30 am 29.11. bleibt unverändert. Intervals.icu: Notiz 21.09. und ausgefallene Events als „KRANK“ markiert, Woche 30.09.–04.10. neu angelegt. |
 | 13.09.2026 | `scripts/laufcoach.py` angelegt — Rechenkern für Prognose, CTL/TSB, Decoupling, Schrittlängen-Drift, Must-Haves, Pacing und Intervalle. Selbsttest verifiziert die Formeln gegen echte Intervals.icu-Werte. Enthält einen **Snapshot** dieser Datei; bei Änderungen hier muss der Block dort nachgezogen werden. |
+| 29.11.2026 | **Aaseelauf als lockerer Lauf absolviert (47:27/9,0 km, HF 138, RPE 3) — Prüfpunkt 38:30 damit nicht gemessen**, weder bestanden noch verfehlt. Zielentscheidung auf Januar 2027 verschoben. |
+| 29.11.2026 | **Umfangsrampe ab KW 45 aufgehoben, Neubaseline 28 km/Woche aus 3 Läufen.** Grund: acht Wochen mit 0–28 km und ohne Qualität (Reisen), CTL 17,1. Aufbau ab KW 49 wieder stufenweise. Athletenstatus war seit 29.09. nicht aktualisiert. |
+| 29.11.2026 | **KW 49 auf Wunsch des Athleten auf 40 km / 5 Läufe gesetzt** (statt 33/4). +43 % auf 28 km, damit über der Rampe. Umgesetzt über einen fünften kurzen Lockerer (Mi 6,5 km), Long Run unverändert 10 km, keine zweite Qualität. Streichkandidat Nummer eins: Mittwoch. |
 
 > **Pflegeregel:** Bei jeder Änderung `updated` im Frontmatter setzen, `naechste_revision`
 > fortschreiben und hier eine Zeile ergänzen. Alte Werte werden ersetzt, nicht gelöscht —
