@@ -2,7 +2,7 @@
 type: strategie
 tags: [homelab, raspberry-pi, firewall, sicherheit, docker]
 status: lebend
-updated: 2026-11-27
+updated: 2026-11-30
 ---
 
 # Firewall-Strategie für den Pi
@@ -30,13 +30,12 @@ Vor allem diese Punkte sind kritisch: VNC (5900) und rpcbind (111) brauchen zur 
 
 ### 1. Standard: alles zu, Ausnahmen explizit
 - Eingehend: Standard **deny**.
-- Ausgehend: Standard allow (Updates, Let's Encrypt, Backups brauchen das).
+- Ausgehend: Standard allow (Updates, Backups und DNS brauchen das).
 - Jede Freigabe hat einen Eintrag im Port-Register (unten), mit Zweck und Begründung.
 
-### 2. Nur das öffentliche Minimum nach außen
-- Das Internet sieht höchstens **einen** Port: 443 (Traefik). Für Let's Encrypt brauchst du dank DNS-01 **keinen** Port 80 mehr.
-- Standardmäßig ist **kein** Dienst aus dem Internet erreichbar. Zugriff von unterwegs läuft über WireGuard (FRITZ!Box).
-- Wenn 443 nicht öffentlich sein muss, bleibt auch das zu. Dann ist der Pi nur über WireGuard erreichbar.
+### 2. Kein Dienst nach außen
+- Das Internet sieht **keinen** Port. Kein Dienst ist aus dem Internet erreichbar; Zugriff von unterwegs läuft über WireGuard (FRITZ!Box).
+- Traefik ist nur im LAN erreichbar: Port 80/443 an die LAN-IP gebunden, TLS über die eigene CA. Details in [[Pi Reverse Proxy]].
 
 ### 3. Interne Dienste nur im Docker-Netz
 - Datenbanken (Postgres, Redis/Valkey) bekommen **kein** `ports:`. Sie sind nur für ihren Stack erreichbar.
@@ -82,8 +81,8 @@ Stand: 2026-11-27. Ziel: alle Einträge auf „geschlossen“ oder „nur LAN/Wi
 | 22/tcp | SSH | nur LAN und WireGuard | ufw-Regel, Schlüssel statt Passwort |
 | 53/tcp+udp | AdGuard DNS | nur LAN | ufw-Regel auf LAN-Subnetz |
 | 853/tcp | AdGuard DoT | nur LAN, falls benötigt | prüfen, ob gebraucht |
-| 80/tcp | Traefik HTTP | geschlossen | Nach Traefik-Umstellung nicht mehr nötig |
-| 443/tcp | Traefik HTTPS | nur LAN/WireGuard, bei Bedarf öffentlich | Entscheidung offen |
+| 80/tcp | Traefik HTTP (nur Redirect) | nur LAN | an LAN-IP binden |
+| 443/tcp | Traefik HTTPS | nur LAN/WireGuard | an LAN-IP binden, IPv6 sperren, siehe [[Pi Reverse Proxy]] |
 | 111/tcp+udp | rpcbind | geschlossen | deaktivieren |
 | 3000/tcp | unbekannt (Arcane?) | nur über Traefik oder LAN | identifizieren |
 | 3552/tcp | unbekannt | nur über Traefik oder LAN | identifizieren |
