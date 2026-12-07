@@ -2,7 +2,7 @@
 type: status
 tags: [laufen, status, steuerung]
 status: lebend
-updated: 2026-11-29
+updated: 2026-12-07
 naechste_revision: 2026-12-13
 ---
 
@@ -150,6 +150,7 @@ unter 3 %.
 | KW 46 (09.–15.11.) | 7,6 | Reise |
 | KW 47 (16.–22.11.) | 27,3 | 3 Läufe, alle locker |
 | KW 48 (23.–29.11.) | 27,9 | 3 Läufe inkl. Aaseelauf (locker) |
+| KW 49 (30.11.–06.12.) | 37,0 | 4 Läufe, 2× Kraft, 1× Badminton. Qualität zu hart (1000er statt 600er, HF bis 179). Long Run 10,1 km |
 
 **Limitierend ist nicht das Herz-Kreislauf-System**, sondern Knochen, Sehnen und
 Bindegewebe — am 13.09. erstmals direkt gemessen (Schrittlängen-Drift). Radfahren baut
@@ -329,6 +330,7 @@ Größe, die im 28er weggebrochen ist. Reiner Kraftaufbau leistet das nicht.
 | 29.11.2026 | **Aaseelauf als lockerer Lauf absolviert (47:27/9,0 km, HF 138, RPE 3) — Prüfpunkt 38:30 damit nicht gemessen**, weder bestanden noch verfehlt. Zielentscheidung auf Januar 2027 verschoben. |
 | 29.11.2026 | **Umfangsrampe ab KW 45 aufgehoben, Neubaseline 28 km/Woche aus 3 Läufen.** Grund: acht Wochen mit 0–28 km und ohne Qualität (Reisen), CTL 17,1. Aufbau ab KW 49 wieder stufenweise. Athletenstatus war seit 29.09. nicht aktualisiert. |
 | 29.11.2026 | **KW 49 auf Wunsch des Athleten auf 40 km / 5 Läufe gesetzt** (statt 33/4). +43 % auf 28 km, damit über der Rampe. Umgesetzt über einen fünften kurzen Lockerer (Mi 6,5 km), Long Run unverändert 10 km, keine zweite Qualität. Streichkandidat Nummer eins: Mittwoch. |
+| 07.12.2026 | **KW 49 gelaufen: 37,0 km in 4 Läufen**, 2× Kraft. Qualität am 01.12. überzogen (5–6×~1000 m @ 3:46–4:00 statt 6×600 @ 3:58–4:05, HF max 179 bei Abbruchgrenze 168). Long Run 10,1 km. KW 50 hält die Stufe (38,5 km), keine neue Umfangsstufe. |
 
 > **Pflegeregel:** Bei jeder Änderung `updated` im Frontmatter setzen, `naechste_revision`
 > fortschreiben und hier eine Zeile ergänzen. Alte Werte werden ersetzt, nicht gelöscht —
