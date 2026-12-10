@@ -1,5 +1,5 @@
 ---
-type: reference
+type: referenz
 tags: [radsport, vuelta, etappen]
 status: lebend
 updated: 2026-08-22

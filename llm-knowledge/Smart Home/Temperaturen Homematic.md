@@ -1,8 +1,9 @@
 ---
 type: messwerte
 tags: [smart-home, homematic, temperatur, heizung]
+status: lebend
+updated: 2026-11-16 20:27
 quelle: Home Assistant (MCP)
-stand: 2026-11-16 20:27
 ---
 
 # 🌡️ Temperaturen – Homematic IP

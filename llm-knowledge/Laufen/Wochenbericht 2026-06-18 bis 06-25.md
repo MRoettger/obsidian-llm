@@ -54,7 +54,7 @@ Auswertung der Trainingswoche aus Intervals.icu im Abgleich mit den [[Laufziele|
 - VO2max 59–60 ml/kg/min → das Potenzial für eine deutlich schnellere Zeit ist vorhanden.
 
 ### Ziel 2: 60–70 km/Woche Laufumfang
-**Ergebnis: nur ~38 km Laufen.** Die Trainingslast kam überwiegend vom Rad (187 km). Klassischer Fall der [[Aktueller Fitnessstatus|Doppeltage-Stolperfalle]].
+**Ergebnis: nur ~38 km Laufen.** Die Trainingslast kam überwiegend vom Rad (187 km). Klassischer Fall der [[Athletenstatus|Doppeltage-Stolperfalle]].
 
 ### Intensitätsverteilung (Ziel 80/20)
 Laufseitig okay (2 lockere Läufe Z1 + 1 Wettkampf). Aber die großen Z2–3-Radeinheiten fügen viel "grauen" aeroben Stress hinzu, der die Laufqualität verwässert.
@@ -64,7 +64,7 @@ Laufseitig okay (2 lockere Läufe Z1 + 1 Wettkampf). Aber die großen Z2–3-Rad
 ## 🔑 Erkenntnisse
 
 1. **Das Problem war Ermüdung, nicht Fitness.** Die Form war da, das Tapering fehlte.
-2. **Schlechte Nacht am 19.06.** (5,8 h, Score 48) — laut [[Aktueller Fitnessstatus]] genau ein "Zone 1–2, nichts forcieren"-Tag, mitten in der Woche.
+2. **Schlechte Nacht am 19.06.** (5,8 h, Score 48) — laut [[Athletenstatus]] genau ein "Zone 1–2, nichts forcieren"-Tag, mitten in der Woche.
 3. **Rad dominiert die Wochenlast** und steht der Laufqualität sowie dem Umfangsziel im Weg.
 
 ---

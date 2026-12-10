@@ -1,7 +1,10 @@
 ---
-title: Generationenkonflikt – Analyse und Argumentationsleitfaden
+type: analyse
 tags: [politik, generationen, rente, argumentation]
+status: stabil
+updated: 2026-12-10
 created: 2026-12-06
+title: Generationenkonflikt – Analyse und Argumentationsleitfaden
 ---
 
 # Generationenkonflikt – Analyse eines Vater-Sohn-Streits

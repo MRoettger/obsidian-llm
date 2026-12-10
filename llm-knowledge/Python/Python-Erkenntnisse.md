@@ -20,7 +20,7 @@ Quelle der Wahrheit bleibt Anki — diese Notizen sind die durchsuchbare, verlin
 - [[Python - Standardbibliothek]] — collections, itertools, functools, pathlib, datetime, json, enum, logging
 - [[Python - Async und Performance]] — asyncio, GIL, Threads vs. Prozesse, Concurrency vs. Parallelism, Profiling
 - [[Python - Datenstrukturen und Komplexität]] — heapq, Membership-Komplexität (list vs. set)
-- [[Python - Data Science (numpy & pandas)]] — loc/iloc, Vektorisierung, apply/map, Views vs. Kopien, SettingWithCopyWarning
+- [[Python - Data Science (numpy und pandas)]] — loc/iloc, Vektorisierung, apply/map, Views vs. Kopien, SettingWithCopyWarning
 
 ---
 

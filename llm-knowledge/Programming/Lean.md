@@ -1,11 +1,11 @@
 ---
+type: wissen
+tags: [programmierung, formale-verifikation, theorem-proving, lean]
+status: stabil
+updated: 2026-12-10
+created: 2026-11-28
 title: "Lean – Beweisassistent und Programmiersprache"
-date: 2026-11-28
 url: https://lean-lang.org/
-tags:
-  - programmierung
-  - formale-verifikation
-  - theorem-proving
 ---
 
 # Lean – Beweisassistent und Programmiersprache

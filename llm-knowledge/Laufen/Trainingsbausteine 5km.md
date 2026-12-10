@@ -65,7 +65,7 @@ Basierend auf der Trainingsanalyse der letzten Wochen und dem Ziel 5-km-Zeit zu 
 ## Verknüpfte Notizen
 - [[Laufziele]]
 - [[Herzfrequenzzonen]]
-- [[Aktueller Fitnessstatus]]
+- [[Athletenstatus]]
 
 ---
 *Stand: Juni 2026 | Quellen: Trainingsanalyse via Intervals.icu, Sportmedizintest*

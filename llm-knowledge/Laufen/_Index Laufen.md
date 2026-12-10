@@ -31,6 +31,8 @@ Map of Content für alle Laufen-Notizen. Flache Ordnerstruktur, Filterung läuft
 
 ## Wochenberichte & Trainingslogs
 - [[Wochenbericht 2026-06-18 bis 06-25]]
+- [[Wochenbericht 2026-06-29 bis 07-05]]
+- [[Wochenbericht 2026-07-13 bis 07-19]]
 - [[Trainingslog 2026-07-02 Schwelle]] — Qualitätseinheit KW 27, Plan-Abgleich
 
 ## Analysen

@@ -7,7 +7,7 @@ updated: 2026-11-29
 
 # Lange gut leben – Was ist dran am Longevity-Hype?
 
-Zusammenfassung der Literaturnotizen: [[_Index]]
+Zusammenfassung der Literaturnotizen: [[_Index Longevity]]
 
 **Podcast:** Hörsaal – Deutschlandfunk Nova
 **Aufnahme:** Silbersalz Science & Media Festival, Halle (Saale), 30. Oktober 2026

@@ -1,6 +1,9 @@
 ---
+type: urlaub
 tags: [radurlaub, planung]
-erstellt: 2026-07-09
+status: planung
+updated: 2026-12-10
+created: 2026-07-09
 ---
 
 # Radurlaub – Übersicht (6 Personen, 3 Autos, Airbnb, Selbstversorgung)

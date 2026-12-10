@@ -1,3 +1,14 @@
+---
+type: moc
+tags: [buch, uebersicht]
+status: lebend
+updated: 2026-12-10
+---
+
+# Bücher — Übersicht
+
+Reines Dataview-Dashboard über `Books/Buchliste/`. Die einzelnen Buchnotizen werden vom Bücher-Skill gepflegt, hier wird nichts von Hand eingetragen.
+
 ## Leseliste
 
 ```dataview

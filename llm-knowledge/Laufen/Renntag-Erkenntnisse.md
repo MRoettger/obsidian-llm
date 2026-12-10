@@ -106,7 +106,7 @@ Start nicht.
 ## Verknüpfte Notizen
 - [[Laufziele]]
 - [[Wochenbericht 2026-06-18 bis 06-25]]
-- [[Aktueller Fitnessstatus]]
+- [[Athletenstatus]]
 - [[Herzfrequenzzonen]]
 - [[Trainingsbausteine 5km]]
 
@@ -117,10 +117,8 @@ Start nicht.
 
 ## 🆕 Neue Support-Dateien (25.06.2026)
 
-Auf Basis dieser Erkenntnisse wurden zwei neue Dateien erstellt:
+Auf Basis dieser Erkenntnisse wurde eine neue Datei erstellt:
 
-- **[[5km-Test-Protokoll]]** — Dokumentations-Vorlage für alle zukünftigen 5-km-Tests. Verhindert, dass wiederholt die gleichen Fehler gemacht werden (Checklist Pre-Test, Test-Day-Logging, Split-Analyse, Post-Test-Lessons-Learned).
-  
 - **[[Rennvorbereitung-Checkliste]]** — Die 3 MUST-HAVES (Temp < 18 °C, TSB +5 bis +15, Keine großen Radfahrten 3 Tage davor) + konkrete Fehler-Vermeidung vom 24.06.
 
 **Warum diese Struktur-Ergänzung nötig war:**

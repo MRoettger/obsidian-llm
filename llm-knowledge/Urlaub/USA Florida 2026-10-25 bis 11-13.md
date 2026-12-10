@@ -1,9 +1,15 @@
 ---
+type: urlaub
+tags: [urlaub, usa, florida]
+status: abgeschlossen
+updated: 2026-12-10
 start: 2026-10-25
 end: 2026-11-13
 ---
 
-# USA 2026
+# USA Florida 2026 — New York, Orlando, Crystal River, Miami
+
+Die tatsächlich gebuchte und durchgeführte Route. Die ursprünglich geplante Ostküsten-Variante (Charleston/Key West) wurde verworfen und liegt als [[USA Ostküste 2026-10-25 bis 11-15|Archivnotiz]] daneben.
 
 
 ## Kosten

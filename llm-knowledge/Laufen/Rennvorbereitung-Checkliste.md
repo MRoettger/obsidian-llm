@@ -103,8 +103,7 @@ Essentielle Erfolgsfaktoren für Rennvorbereitung auf Basis der Erkenntnis vom 2
 
 ## Verwandte Notizen
 - [[Renntag-Erkenntnisse]] — Was beim 24.06.2026 schiefging
-- [[5km-Test-Protokoll]] — Dokumentations-Vorlage für Tests
-- [[Aktueller Fitnessstatus]] — TSB & CTL monitoren
+- [[Athletenstatus]] — TSB & CTL monitoren
 - [[Herzfrequenzzonen]] — Für HF-basierte Steurung bei Hitze
 
 ---

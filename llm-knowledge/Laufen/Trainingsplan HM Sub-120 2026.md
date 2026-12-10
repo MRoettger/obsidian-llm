@@ -94,7 +94,7 @@ Pyramidal → polarisiert (Filipas et al. 2022): erst breite Grundlage mit orden
 
 ## Verknüpfte Notizen
 - [[HM-Aufbau Forschungsgrundlagen 2026]] — wissenschaftliche Basis & Quellen
-- [[Laufziele]] · [[Trainingsmethoden Halbmarathon Marathon]] · [[Trainingspräferenzen]] · [[Herzfrequenzzonen]] · [[Aktueller Fitnessstatus]]
+- [[Laufziele]] · [[Trainingsmethoden Halbmarathon Marathon]] · [[Trainingspräferenzen]] · [[Herzfrequenzzonen]] · [[Athletenstatus]]
 
 ---
 *Stand: 28.06.2026 (konsolidierte Fassung, ersetzt frühere 12-Wochen-Entwürfe) | Quellen: Intervals.icu, Vault-Notizen, Sportwissenschaft 2014–2026*

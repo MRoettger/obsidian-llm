@@ -1,4 +1,8 @@
 ---
+type: urlaub
+tags: [urlaub, planung]
+status: abgeschlossen
+updated: 2026-12-10
 start: 2026-08-07
 end: 2026-08-15
 ---

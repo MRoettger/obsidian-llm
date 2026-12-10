@@ -87,7 +87,7 @@ Beim 5 km irrelevant, bei HM/Marathon erfolgsentscheidend:
 
 ---
 
-## ⚠️ Persönliche Stolperfallen (aus [[Aktueller Fitnessstatus]])
+## ⚠️ Persönliche Stolperfallen (aus [[Athletenstatus]])
 
 - **Doppeltage (Rad + Lauf):** Bei HM/Marathon noch kritischer — große Radeinheiten **nicht** vor den langen Lauf oder Schlüsseleinheiten legen. Long Run hat Priorität.
 - **Schlechter Schlaf** (z. B. < 6 h, Score < 50) → harte Einheiten verschieben, Zone 1–2 laufen.
@@ -110,7 +110,7 @@ Beim 5 km irrelevant, bei HM/Marathon erfolgsentscheidend:
 ## Verknüpfte Notizen
 - [[Laufziele]]
 - [[Herzfrequenzzonen]]
-- [[Aktueller Fitnessstatus]]
+- [[Athletenstatus]]
 - [[Trainingsbausteine 5km]]
 
 ---

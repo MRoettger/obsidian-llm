@@ -1,7 +1,7 @@
 ---
 type: wettkampf
 tags: [laufen, wettkampf, halbmarathon, venloop]
-status: fix
+status: fixiert
 updated: 2026-09-03
 datum: 2027-03-21
 distanz: halbmarathon

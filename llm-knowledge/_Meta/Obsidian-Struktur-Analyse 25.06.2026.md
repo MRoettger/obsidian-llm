@@ -1,13 +1,13 @@
 ---
 type: meta
-tags: [laufen, obsidian-struktur, archiv]
+tags: [obsidian-struktur, meta, archiv]
 status: ueberholt
 updated: 2026-06-28
 ---
 
 # 🏗️ Obsidian-Struktur für Laufen — Analyse & Verbesserungen (überholt)
 
-> **Hinweis (28.06.2026):** Der unten vorgeschlagene Ordnerplan mit Emoji-Unterordnern wurde verworfen. Statt tiefer Ordnerverschachtelung gibt es jetzt eine flache Struktur mit YAML-Frontmatter (`type`, `tags`, `status`) pro Notiz plus [[_Index]] als zentralen Einstiegspunkt — das ist für ein LLM leichter durchsuch- und filterbar als Ordnertiefe. Dieses Dokument bleibt als Historie erhalten.
+> **Hinweis (28.06.2026):** Der unten vorgeschlagene Ordnerplan mit Emoji-Unterordnern wurde verworfen. Statt tiefer Ordnerverschachtelung gibt es jetzt eine flache Struktur mit YAML-Frontmatter (`type`, `tags`, `status`) pro Notiz plus [[_Index Laufen]] als zentralen Einstiegspunkt — das ist für ein LLM leichter durchsuch- und filterbar als Ordnertiefe. Dieses Dokument bleibt als Historie erhalten.
 
 **Stand: 25. Juni 2026 | Nach 5-km-Test Auswertung**
 
@@ -48,7 +48,7 @@ Laufen/
 ### 2. **Keine prospektive Test-Dokumentation**
 **Problem:** Test-Daten werden nachträglich analysiert (wie heute). Bessere Struktur: **vor dem Test** alle Bedingungen dokumentieren, dann systematisch ausfüllen.
 
-**Lösung:** ✅ **GELÖST** — [[5km-Test-Protokoll]] hinzugefügt
+**Lösung:** ✅ **GELÖST** — `5km-Test-Protokoll` hinzugefügt
 - Pre-Test Checkliste (3–4 Tage davor)
 - Test-Tag Dokumentation (Wetter, Status, Splits)
 - Post-Test Analyse (was lief gut, was nicht)
@@ -130,7 +130,7 @@ Laufen/
 
 ### Diese Woche (bis 01.07.)
 - [ ] **Wochenberichte ab sofort strukturiert schreiben** (Format: TSB-Trend, Training-Qualität, Schlaf-Score, nächste Woche Fokus)
-- [ ] **Erste 5-km-Test ausfüllen** mit dem [[5km-Test-Protokoll]] retrospektiv (24.06.)
+- [ ] **Erste 5-km-Test ausfüllen** mit dem `5km-Test-Protokoll` retrospektiv (24.06.)
 
 ### Optional (für später)
 - [ ] Monatsbericht-Template (zum Ende Juni)
@@ -141,12 +141,12 @@ Laufen/
 ## Verknüpfungen
 
 **Neu verlinkt in Laufziele:**
-- [[5km-Retry-Plan 22.07.2026]] (zu erstellen)
+- `5km-Retry-Plan 22.07.2026` (zu erstellen)
 - [[Rennvorbereitung-Checkliste]]
-- [[5km-Test-Protokoll]]
+- `5km-Test-Protokoll`
 
 **Neu verlinkt in Renntag-Erkenntnisse:**
-- [[5km-Test-Protokoll]]
+- `5km-Test-Protokoll`
 - [[Rennvorbereitung-Checkliste]]
 
 ---

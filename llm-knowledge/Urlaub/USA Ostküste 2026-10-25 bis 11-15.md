@@ -1,12 +1,16 @@
 ---
-tags: [urlaub, planung, usa]
+type: urlaub
+tags: [urlaub, usa, planung]
+status: ueberholt
+updated: 2026-12-10
+created: 2026-08-23
 start: 2026-10-25
 end: 2026-11-15
-erstellt: 2026-08-23
-status: Planung – noch nichts gebucht
 ---
 
 # USA Ostküste 2026 – New York, Charleston, Key West, Miami
+
+> **Nicht gebuchte Variante (Stand 23.08.2026).** Diese Route wurde zugunsten der Florida-Variante verworfen; tatsächlich gereist wurde New York → Orlando → Crystal River → Miami (25.10.–13.11.2026), siehe [[USA Florida 2026-10-25 bis 11-13]]. Die Notiz bleibt als Kosten- und Planungsreferenz erhalten — die Kostenschätzung und die Einreise-Checkliste gelten weiter.
 
 ## 1. Eckdaten
 
@@ -316,4 +320,4 @@ Ich habe den Tagesplan **konservativ auf die Umsteigevariante** ausgelegt. Wenn 
 
 ## Verwandte Notizen
 
-- [[Urlaub August]] — Format der Kostenaufstellung als Vorbild
+- [[Urlaub August 2026]] — Format der Kostenaufstellung als Vorbild

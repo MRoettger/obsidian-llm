@@ -2,8 +2,8 @@
 type: trainingslog
 tags: [laufen, trainingslog, schwelle]
 status: abgeschlossen
-datum: 2026-07-02
 updated: 2026-07-02
+datum: 2026-07-02
 ---
 
 # 🏃 Trainingslog 02.07.2026 — Qualitätseinheit (Schwelle/Tempo)

@@ -99,9 +99,15 @@ Die Office-Bag hat innen **39 × 29 × 15 cm** – die Thule Gauntlet (38,5 × 2
 
 - **Pedale** – nicht im Lieferumfang; je nach Vorliebe Flat oder Klick.
 - **Rücklicht** – der Quick-Rack L hat eine Lichtvorbereitung.
+- **Vorderlicht** – für den Arbeitsweg Pflicht; beim Kauf auf StVZO-Zulassung und Nabendynamo-/Akku-Kompatibilität achten.
 - **Schloss** – z. B. ein Bügel- oder Faltschloss.
 - **Flaschenhalter + Flasche** – das Backroad FF hat Montagepunkte.
 - **Kleine Werkzeugtasche/Multitool** – für unterwegs.
+- **Heißwachs** – für die Kettenpflege; passendes Wachs und ein zweiter, vorgewachster Kette als Wechsel.
+- **Kocher** – nur für Bikepacking, nicht für den Pendelbetrieb.
+- **Handschuhe** – im Winter auf dem Arbeitsweg.
+- **Reifen-Alternative:** [Continental Grand Prix 5000 AS TR](https://www.continental-reifen.de/products/bicycle/tires/grand-prix-5000-allseason-tr/) in **35 mm (35-622)** — schmaler und schneller als die serienmäßigen 40-mm-G-One, passt laut Reifenfreiheit (bis 45 mm) problemlos.
+- **Überschuhe** – siehe [Bike24](https://www.bike24.de/p1950347.html?origin=CP&sku=3205517).
 
 ## 7. Kostenübersicht
 
