@@ -2,7 +2,7 @@
 type: moc
 tags: [laufen, uebersicht]
 status: lebend
-updated: 2026-08-26
+updated: 2026-12-10
 ---
 
 # Laufen — Übersicht
@@ -27,6 +27,7 @@ Map of Content für alle Laufen-Notizen. Flache Ordnerstruktur, Filterung läuft
 - [[Wettkampf 2026-09-13 Münster 28]] — Wecker-28, kontrollierter Wettkampf + Datenpunkt
 - [[Wettkampf 2026-11-29 Advents-Aaseelauf]] — 10 km Münster, Nebenrennen ohne Fokus, angemeldet
 - [[Wettkampf 2027-03-21 Venloop]] — HM-Zielrennen Sub-1:20, Startplatz gesichert
+- [[Laufkalender Osnabrück 50 km]] — alle Läufe 5–42 km im 50-km-Radius, Saison 2027, mit Serienzuordnung
 
 ## Wochenberichte & Trainingslogs
 - [[Wochenbericht 2026-06-18 bis 06-25]]

@@ -1,0 +1,11 @@
+
+- [ ] Rad
+- [ ] Taschen 
+- [ ] Gepäckträger
+- [ ] heißwachs
+- [ ] kocher 
+- [ ] vorderlicht
+- [ ] [Überschuhe](https://www.bike24.de/p1950347.html?origin=CP&sku=3205517)
+- [ ] ggf. Handschuhe
+- [ ] Mäntel [Continental Grand Prix 5000 AS TR](https://www.continental-reifen.de/products/bicycle/tires/grand-prix-5000-allseason-tr/) **in 35 mm (35-622)**
+- [ ] 
