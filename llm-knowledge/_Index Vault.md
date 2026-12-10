@@ -38,3 +38,8 @@ Zentrale Übersicht über alle Wissensbereiche. Jeder Bereich hat einen eigenen 
 `status`: `lebend` · `stabil` · `laufend` · `planung` · `geplant` · `aktiv` · `abgeschlossen` · `ueberholt` · `archiv`
 
 Datumsfelder: `updated` (letzte inhaltliche Änderung) und `created` (Anlage). Keine Varianten wie `erstellt`, `stand`, `date`.
+
+## Werkzeuge im Repo
+
+- `scripts/laufcoach.py` — Rechenkern für Pacing, CTL/ATL/TSB, VDOT/Riegel. Liest `Laufen/Planung/Athletenstatus.md`.
+- `scripts/graphify_rebuild.sh` — baut den graphify-Graphen sequenziell neu. Nötig nach großen Umbauten (viele Dateien bewegt), weil die parallele Extraktion in der nono-Sandbox an POSIX-Semaphoren scheitert und dann nur der post-commit-Hook still fehlschlägt. Mit `--force` auch bei sinkender Knotenzahl schreiben.
