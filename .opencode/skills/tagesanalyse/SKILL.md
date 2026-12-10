@@ -10,7 +10,7 @@ die Woche und plant voraus. Diese Analyse geht in die Tiefe einer Session und en
 mit einer Konsequenz für die nächsten 1–3 Tage — nicht mit einem Wochenplan.
 
 Keine Zonen, LTHR-Werte oder Zielpaces in dieser Datei. Die stehen in
-`llm-knowledge/Laufen/Athletenstatus.md` und werden dort gelesen. Steht ein Wert in
+`llm-knowledge/Laufen/Planung/Athletenstatus.md` und werden dort gelesen. Steht ein Wert in
 beiden, gilt die Statusdatei.
 
 **Rechne nicht im Kopf.** Für Decoupling, TSB, Schrittlängen-Drift, Riegel/VDOT und
@@ -43,7 +43,7 @@ Gib im Ergebnis die Zahl an, nicht den Aufruf.
 ## 1. Daten holen — in dieser Reihenfolge
 
 1. Aktuelles Datum über das time-MCP.
-2. `llm-knowledge/Laufen/Athletenstatus.md` — Zonen, LTHR, Zielpaces, aktives Ziel.
+2. `llm-knowledge/Laufen/Planung/Athletenstatus.md` — Zonen, LTHR, Zielpaces, aktives Ziel.
 3. `get_activities` letzte 10 Tage. Daraus die zu analysierende Einheit
    identifizieren. Ist unklar welche gemeint ist: die jüngste Einheit nehmen und
    das ansagen, nicht rückfragen.

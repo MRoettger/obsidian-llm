@@ -13,7 +13,7 @@ eine gelaufene Einheit. Hier geht es um den Umbau eines bestehenden Plans gegen 
 neue Randbedingung — und um die Frage, ob der Umbau das Saisonziel beschädigt.
 
 Keine Zonen, LTHR-Werte, Zielpaces oder Umfangsstufen in dieser Datei. Die stehen in
-`llm-knowledge/Laufen/Athletenstatus.md` und werden dort gelesen. Steht ein Wert in
+`llm-knowledge/Laufen/Planung/Athletenstatus.md` und werden dort gelesen. Steht ein Wert in
 beiden, gilt die Statusdatei.
 
 **Rechne nicht im Kopf.** `scripts/laufcoach.py` hat die Formeln, verifiziert gegen
@@ -32,7 +32,7 @@ Gib im Ergebnis die Zahl an, nicht den Aufruf.
 ## 1. Daten holen — in dieser Reihenfolge
 
 1. Aktuelles Datum über das time-MCP. Ohne korrektes Datum ist jede Wochenlogik falsch.
-2. `llm-knowledge/Laufen/Athletenstatus.md` — Zonen, aktives Ziel, **Umfangsrampe**,
+2. `llm-knowledge/Laufen/Planung/Athletenstatus.md` — Zonen, aktives Ziel, **Umfangsrampe**,
    Abbruch- und Freigabekriterien, Regeln für Nebensportarten und Kraft.
 3. `get_activities` letzte 14–21 Tage — was ist real passiert, wann war der letzte
    harte Reiz, wie viel Umfang steht schon in der laufenden Woche.

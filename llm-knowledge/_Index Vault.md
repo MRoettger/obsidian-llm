@@ -26,7 +26,7 @@ Zentrale Übersicht über alle Wissensbereiche. Jeder Bereich hat einen eigenen 
 
 ## Konventionen
 
-1. **Flache Ordner pro Bereich.** Keine thematischen Unterordner — Filterung läuft über `type` und `tags` im Frontmatter. Ausnahmen mit Begründung: `Books/Buchliste/` (Pfad wird vom Bücher-Skill und von Dataview-Abfragen verwendet) und `Gesundheit/Longevity/` (Literatur-Sammlung mit eigenem Index).
+1. **Höchstens zwei Ebenen:** `Bereich/Thema/`. Der Bereich ist der Lebensbereich, der Unterordner eine abgeschlossene Themengruppe (Lauf-Arbeitsphase, Rundfahrt, Dienst-Cluster). Innerhalb der Gruppe bleibt es flach, gefiltert wird über `type` und `tags`. Keine dritte Ebene.
 2. **Ein Index pro Bereich**, benannt `_Index <Bereich>.md`. Eindeutiger Dateiname, damit Wikilinks nicht zwischen Bereichen springen. Neue Notizen werden dort verlinkt. Bereiche mit nur einer Notiz (Radurlaub, Politik, Programming, Smart Home) bekommen keinen eigenen Index — dort führt der Link oben direkt zur Notiz.
 3. **Frontmatter ist Pflicht:** `type`, `tags`, `status`, `updated`.
 4. **Namen:** Datum als `YYYY-MM-DD`; Zeiträume als `YYYY-MM-DD bis MM-DD`, wenn beide Daten im selben Jahr liegen (sonst zweites Jahr ausschreiben).

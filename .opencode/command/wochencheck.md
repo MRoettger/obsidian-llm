@@ -11,7 +11,7 @@ Zusatzkontext vom Athleten (kann leer sein): $ARGUMENTS
 ## 1. Daten holen
 
 - Aktuelles Datum über das time-MCP.
-- `llm-knowledge/Laufen/Athletenstatus.md` lesen.
+- `llm-knowledge/Laufen/Planung/Athletenstatus.md` lesen.
 - Aktivitäten der letzten 14 Tage.
 - Wellness-Daten der letzten 14 Tage.
 - Geplante Events der kommenden 10 Tage.

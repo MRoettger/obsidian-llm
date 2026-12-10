@@ -2,14 +2,12 @@
 type: moc
 tags: [radsport, uebersicht]
 status: lebend
-updated: 2026-12-05
+updated: 2026-12-10
 ---
 
 # Radsport — Übersicht
 
-Map of Content für Radsport-Notizen (Rennen, Rundfahrten, Fahrer) sowie Ausrüstung und Kauf. Gleiche Prinzipien wie im Laufen-Ordner: flache Struktur, Filterung über `type` und `tags` im Frontmatter.
-
-## Vuelta a España 2026
+## Vuelta a España 2026 — `Vuelta 2026/`
 - [[Vuelta 2026 Übersicht]] — Eckdaten, Streckencharakter, spannendste Etappen
 - [[Vuelta 2026 Etappen]] — alle 21 Etappen mit Tabelle und Detail zu den Schlüsseletappen
 - [[Vuelta 2026 Favoriten]] — GC-Favoriten, Outsider, Sprinter/Punktewertung
@@ -19,6 +17,6 @@ Map of Content für Radsport-Notizen (Rennen, Rundfahrten, Fahrer) sowie Ausrüs
 - [[Rose Backroad FF – Kauf und Taschen]] — Bike, Gepäckträger, Taschen und Laptopschutz für den Arbeitsweg
 
 ## Prinzip für neue Notizen
-1. Immer Frontmatter mit `type`, `tags`, `status`, `updated` setzen.
-2. Diese Index-Datei bei jeder neuen Notiz um einen Link ergänzen.
-3. Keine neuen Unterordner anlegen — Auffindbarkeit läuft über Frontmatter + Links.
+1. Frontmatter mit `type`, `tags`, `status`, `updated`.
+2. Rundfahrten bekommen einen eigenen Unterordner (`Vuelta 2026/`), Ausrüstung bleibt oben.
+3. Diese Datei bei jeder neuen Notiz ergänzen.

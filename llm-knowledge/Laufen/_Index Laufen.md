@@ -7,47 +7,49 @@ updated: 2026-12-10
 
 # Laufen — Übersicht
 
-Map of Content für alle Laufen-Notizen. Flache Ordnerstruktur, Filterung läuft über `type` und `tags` im Frontmatter statt über Unterordner — leichter für ein LLM zu durchsuchen als verschachtelte Ordner.
+Map of Content für alle Laufen-Notizen. Die Ordner bilden den Arbeitsablauf ab: **Planung → Training → Wettkämpfe → Auswertung**, dazu **Veranstaltungen** als Nachschlagewerk und **Referenz** als Nachschlagewerk für Zahlen.
 
-## Ziele & Status
+## Planung/ — womit gesteuert wird
 - **[[Athletenstatus]]** — ⭐ maßgebliche Quelle für aktuellen Zustand: Zonen, LTHR, Zielpaces, Umfangstoleranz, aktives Ziel. Schlägt bei Widerspruch alle anderen Notizen.
 - [[Laufziele]] — Saisonziele, aktueller Hauptfokus
-- [[Herzfrequenzzonen]] — Zonen-Referenz aus dem Stufentest
-
-## Pläne & Methodik
-- [[Trainingsplan HM Sub-120 2026]] — aktiver 16-Wochen-Plan
-- [[HM-Aufbau Forschungsgrundlagen 2026]] — wissenschaftliche Grundlage des Plans
-- [[Trainingsmethoden Halbmarathon Marathon]] — Methodik-Referenz HM/Marathon
-- [[Trainingsbausteine 5km]] — abgeschlossener 5-km-Fokus
 - [[Trainingspräferenzen]] — persönliche Vorgaben, haben Vorrang vor Faustregeln
 
-## Rennen & Tests
+## Training/ — wie trainiert wird
+- [[Trainingsplan HM Sub-120 2026]] — aktiver 16-Wochen-Plan
+- [[HM-Aufbau Forschungsgrundlagen 2026]] — wissenschaftliche Grundlage des Plans
+- [[Intervalltraining Forschungsstand 2026]] — Evidenz zu Intervallformen
+- [[Trainingsmethoden Halbmarathon Marathon]] — Methodik-Referenz HM/Marathon
+- [[Trainingsbausteine 5km]] — abgeschlossener 5-km-Fokus
+- [[Trainingslog 2026-07-02 Schwelle]] — Qualitätseinheit KW 27, Plan-Abgleich
+- [[Urlaub 2026-07-13 bis 07-19]] — Urlaubswoche (Rennrad), Plan-Anpassung KW 29–31
+
+## Wettkämpfe/ — wo gestartet wird
+- [[Wettkampf 2027-03-21 Venloop]] — HM-Zielrennen Sub-1:20, Startplatz gesichert
+- [[Wettkampf 2026-11-29 Advents-Aaseelauf]] — 10 km Münster, Nebenrennen ohne Fokus
+- [[Wettkampf 2026-09-13 Münster 28]] — Wecker-28, kontrollierter Wettkampf + Datenpunkt
 - [[Rennvorbereitung-Checkliste]] — Checkliste vor jedem Test/Rennen
 - [[Renntag-Erkenntnisse]] — laufend gepflegte Fehler-Datenbank
-- [[Wettkampf 2026-09-13 Münster 28]] — Wecker-28, kontrollierter Wettkampf + Datenpunkt
-- [[Wettkampf 2026-11-29 Advents-Aaseelauf]] — 10 km Münster, Nebenrennen ohne Fokus, angemeldet
-- [[Wettkampf 2027-03-21 Venloop]] — HM-Zielrennen Sub-1:20, Startplatz gesichert
+
+## Veranstaltungen/ — was es in der Region gibt
 - [[Laufkalender Osnabrück 50 km]] — alle Läufe 5–42 km im 50-km-Radius, Saison 2027, mit Serienzuordnung
 
-## Wochenberichte & Trainingslogs
+## Auswertung/ — was passiert ist
+- [[Umfangshistorie 2025-2026]] — 64 Wochen Wochenumfänge, Belastbarkeit und Konstanz
 - [[Wochenbericht 2026-06-18 bis 06-25]]
 - [[Wochenbericht 2026-06-29 bis 07-05]]
 - [[Wochenbericht 2026-07-13 bis 07-19]]
-- [[Trainingslog 2026-07-02 Schwelle]] — Qualitätseinheit KW 27, Plan-Abgleich
 
-## Analysen
-- [[Umfangshistorie 2025-2026]] — 64 Wochen Wochenumfänge, Belastbarkeit und Konstanz
+## Referenz/
+- [[Herzfrequenzzonen]] — Zonen-Referenz aus dem Stufentest
 
 ## Werkzeuge
-- `scripts/laufcoach.py` — Rechenkern: Riegel/VDOT-Prognose, CTL/ATL/TSB, Decoupling und Schrittlängen-Drift, Wettkampf-Must-Haves, Pacing, Intervallplanung. Enthält einen Snapshot von [[Athletenstatus]] — bei Änderungen dort nachziehen. Prüfen mit `python3 scripts/laufcoach.py --self-test`.
-
-## Urlaub & Pausen
-- [[Urlaub 2026-07-13 bis 07-19]] — Rennrad-Urlaub (KW 29), Plan-Anpassung KW 29–31
+- `scripts/laufcoach.py` — Rechenkern: Riegel/VDOT-Prognose, CTL/ATL/TSB, Decoupling und Schrittlängen-Drift, Wettkampf-Must-Haves, Pacing, Intervallplanung. Liest `Laufen/Planung/Athletenstatus.md`; enthält einen Snapshot davon — bei Änderungen dort nachziehen. Prüfen mit `python3 scripts/laufcoach.py --self-test`.
 
 ## Prinzip für neue Notizen
 1. Immer Frontmatter mit `type`, `tags`, `status`, `updated` setzen.
-2. Diese Index-Datei bei jeder neuen Notiz um einen Link ergänzen.
-3. Keine neuen Unterordner anlegen — Auffindbarkeit läuft über Frontmatter + Links, nicht über Ordnertiefe.
+2. Die passende Unterordner wählen: Planung, Training, Wettkämpfe, Veranstaltungen, Auswertung, Referenz.
+3. Diese Index-Datei bei jeder neuen Notiz um einen Link ergänzen.
+4. Wochenberichte und Wettkampfnotizen tragen das Datum im Namen (`YYYY-MM-DD`), damit sie chronologisch sortieren.
 
 ## Hinweis zur Aktualität
 

@@ -31,7 +31,7 @@ und begründe es mit den Daten.
 Dein eigener Prompt enthält **keine** Zonen, Schwellenwerte, Zielpaces oder
 Umfangsangaben. Das ist Absicht: diese Werte veralten, dieser Prompt nicht.
 
-**Lies zu Beginn jeder Session `llm-knowledge/Laufen/Athletenstatus.md`.**
+**Lies zu Beginn jeder Session `llm-knowledge/Laufen/Planung/Athletenstatus.md`.**
 
 Diese Datei ist die maßgebliche Quelle für Zonen, LTHR, aktuelle Zielpaces,
 Leistungsdatenpunkte, Umfangstoleranz und das aktive Wettkampfziel. Sie schlägt jede
