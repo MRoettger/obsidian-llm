@@ -2,7 +2,7 @@
 type: status
 tags: [laufen, status, steuerung]
 status: lebend
-updated: 2026-12-07
+updated: 2026-12-11
 naechste_revision: 2026-12-13
 ---
 
@@ -260,6 +260,10 @@ nicht das Niveau.
   - Folge: eFTP wird weiter fallen (aktuell ~272 W, von 276 W Ende August). Das ist
     akzeptiert und kein Warnsignal.
 - **Badminton:** gelegentlich, erzeugt unkontrollierte HF-Spitzen. Nicht in Wettkampfwochen.
+  **Fester Termin seit Dezember 2026: Donnerstag.** Deshalb ist der Donnerstag kein Lauftag
+  mehr — der vierte Lauf der Woche liegt auf **Freitag** (vorher der freie Tag). Badminton
+  ersetzt den Lauf nicht: 60–65 Load sind ein Reiz, aber kein laufspezifischer und kein
+  struktureller.
 
 ---
 
@@ -331,6 +335,7 @@ Größe, die im 28er weggebrochen ist. Reiner Kraftaufbau leistet das nicht.
 | 29.11.2026 | **Umfangsrampe ab KW 45 aufgehoben, Neubaseline 28 km/Woche aus 3 Läufen.** Grund: acht Wochen mit 0–28 km und ohne Qualität (Reisen), CTL 17,1. Aufbau ab KW 49 wieder stufenweise. Athletenstatus war seit 29.09. nicht aktualisiert. |
 | 29.11.2026 | **KW 49 auf Wunsch des Athleten auf 40 km / 5 Läufe gesetzt** (statt 33/4). +43 % auf 28 km, damit über der Rampe. Umgesetzt über einen fünften kurzen Lockerer (Mi 6,5 km), Long Run unverändert 10 km, keine zweite Qualität. Streichkandidat Nummer eins: Mittwoch. |
 | 07.12.2026 | **KW 49 gelaufen: 37,0 km in 4 Läufen**, 2× Kraft. Qualität am 01.12. überzogen (5–6×~1000 m @ 3:46–4:00 statt 6×600 @ 3:58–4:05, HF max 179 bei Abbruchgrenze 168). Long Run 10,1 km. KW 50 hält die Stufe (38,5 km), keine neue Umfangsstufe. |
+| 11.12.2026 | **Wochenstruktur: Donnerstag ist Badminton-Tag, Freitag der vierte Lauftag.** Badminton liegt seit zwei Wochen fest am Donnerstag (03.12., 10.12.) und hat den geplanten Lauf beide Male verdrängt. Reine Wochentagsverschiebung — keine Rampenstufe, kein neuer Athletenzustand. KW 50 nach Umbau: 37,1 km aus 5 Läufen, Qualität Di, Kraft Mi + Sa. |
 
 > **Pflegeregel:** Bei jeder Änderung `updated` im Frontmatter setzen, `naechste_revision`
 > fortschreiben und hier eine Zeile ergänzen. Alte Werte werden ersetzt, nicht gelöscht —
