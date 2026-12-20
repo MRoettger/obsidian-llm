@@ -2,7 +2,7 @@
 type: moc
 tags: [uebersicht, vault, index]
 status: lebend
-updated: 2026-12-10
+updated: 2026-12-20
 ---
 
 # 🗂️ Vault — Einstiegspunkt
@@ -22,6 +22,7 @@ Zentrale Übersicht über alle Wissensbereiche. Jeder Bereich hat einen eigenen 
 | **Politik** | 1 | [[Generationenkonflikt-Analyse]] |
 | **Programming** | 1 | [[Lean]] |
 | **Smart Home** | 1 | [[Temperaturen Homematic]] |
+| **Technik** | 1 | [[LG OLED C6 77 Zoll – TV, Halterung & Soundbar]] — TV- und Soundbar-Kaufberatung |
 | **Meta** | 1 | [[Obsidian-Struktur-Analyse 25.06.2026]] — Vault-Konventionen (Historie) |
 
 ## Konventionen
