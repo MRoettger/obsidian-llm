@@ -1,0 +1,173 @@
+<mxfile host="Electron">
+  <diagram id="netzwerk-topologie" name="Netzwerk-Topologie">
+    <mxGraphModel dx="1279" dy="848" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1260" pageHeight="1060" math="0" shadow="0" adaptiveColors="auto">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;fontColor=#1B1F24;" value="Netzwerk-Topologie FRITZ!Box" vertex="1">
+          <mxGeometry height="30" width="470" x="504" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="inet" parent="1" style="rounded=1;arcSize=50;fillColor=#F2F4F7;strokeColor=#B8C0CC;fontSize=14;fontStyle=1;html=1;" value="Internet" vertex="1">
+          <mxGeometry height="44" width="140" x="669" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="fritz" parent="1" style="rounded=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;html=1;" value="&lt;b&gt;FRITZ!Box (Mesh Master)&lt;/b&gt;&lt;br&gt;Haupt-IP: .178.1&lt;br&gt;Gast-IP: .179.1" vertex="1">
+          <mxGeometry height="88" width="260" x="609" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="sw1" parent="1" style="rounded=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;html=1;" value="&lt;b&gt;Switch 1 (Hauptnetz)&lt;/b&gt;&lt;br&gt;192.168.178.x" vertex="1">
+          <mxGeometry height="64" width="240" x="302" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="sw2" parent="1" style="rounded=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;html=1;" value="&lt;b&gt;Switch 2 (IoT/Gast)&lt;/b&gt;&lt;br&gt;192.168.179.x" vertex="1">
+          <mxGeometry height="64" width="240" x="935" y="316" as="geometry" />
+        </mxCell>
+        <mxCell id="pc" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="PC" vertex="1">
+          <mxGeometry height="56" width="85" x="20" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="nas" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="NAS" vertex="1">
+          <mxGeometry height="56" width="85" x="121" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="pihole" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="Pi-hole" vertex="1">
+          <mxGeometry height="56" width="85" x="222" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="repeater" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="&lt;b&gt;2. FRITZ!Box /&lt;br&gt;FRITZ!Repeater&lt;/b&gt;&lt;br&gt;(Mesh Repeater)" vertex="1">
+          <mxGeometry height="70" width="190" x="323" y="423" as="geometry" />
+        </mxCell>
+        <mxCell id="repeater2" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="&lt;b&gt;FRITZ!Repeater 2&lt;/b&gt;&lt;br&gt;(Mesh Repeater)" vertex="1">
+          <mxGeometry height="56" width="140" x="529" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="repeater3" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="&lt;b&gt;FRITZ!Repeater 3&lt;/b&gt;&lt;br&gt;(Mesh Repeater)" vertex="1">
+          <mxGeometry height="56" width="140" x="685" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="hue" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="Hue" vertex="1">
+          <mxGeometry height="56" width="100" x="880" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="kameras" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="Kameras" vertex="1">
+          <mxGeometry height="56" width="100" x="1005" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="tvbox" parent="1" style="rounded=1;fillColor=#FFFFFF;strokeColor=#8A94A6;fontSize=14;html=1;" value="TV-Box" vertex="1">
+          <mxGeometry height="56" width="100" x="1130" y="430" as="geometry" />
+        </mxCell>
+        <mxCell id="wlan_priv" parent="1" style="rounded=1;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontSize=14;html=1;" value="&lt;b&gt;Privates WLAN&lt;/b&gt;&lt;br&gt;192.168.178.x&lt;br&gt;(Handy, Laptop, etc.)" vertex="1">
+          <mxGeometry height="80" width="230" x="150" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="wlan_iot" parent="1" style="rounded=1;fillColor=#F3EEFF;strokeColor=#B9A6F0;fontSize=14;html=1;" value="&lt;b&gt;IoT-Gast-WLAN&lt;/b&gt;&lt;br&gt;192.168.179.x&lt;br&gt;(Steckdosen, Sauger, etc.)" vertex="1">
+          <mxGeometry height="80" width="230" x="542" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="legend" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=12;fontColor=#5A626E;" value="Gestrichelte Linien = WLAN-Funkstrecke" vertex="1">
+          <mxGeometry height="22" width="300" x="150" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="inet" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="fritz" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="fritz" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;fontSize=12;fontColor=#5A626E;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="sw1" value="LAN 1–3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="fritz" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;fontSize=12;fontColor=#5A626E;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="sw2" value="LAN 4 = Gastzugang">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="pc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="nas" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="pihole" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="repeater" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="repeater2" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" edge="1" parent="1" source="sw1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="repeater3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" edge="1" parent="1" source="sw2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="hue" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" edge="1" parent="1" source="sw2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="kameras" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" edge="1" parent="1" source="sw2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;html=1;strokeColor=#8A94A6;strokeWidth=1.5;labelBackgroundColor=default;defaultLabelBackgroundColor=page;" target="tvbox" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" edge="1" parent="1" source="repeater" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;dashed=1;dashPattern=6 4;html=1;strokeColor=#8A94A6;strokeWidth=1.5;fontSize=12;fontColor=#5A626E;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="wlan_priv" value="Haupt-WLAN">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" edge="1" parent="1" source="repeater" style="edgeStyle=orthogonalEdgeStyle;rounded=1;endArrow=none;dashed=1;dashPattern=6 4;html=1;strokeColor=#8A94A6;strokeWidth=1.5;fontSize=12;fontColor=#5A626E;labelBackgroundColor=default;defaultLabelBackgroundColor=page;labelPlacement=auto;" target="wlan_iot" value="Gast-WLAN">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tabtitle" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;fontColor=#1B1F24;" value="Vergleich der beiden Netze" vertex="1">
+          <mxGeometry height="26" width="400" x="200" y="742" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Merkmal" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="776" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Hauptnetz (privat)" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="776" as="geometry" />
+        </mxCell>
+        <mxCell id="t0_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="Gast-/IoT-Netz" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="776" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="IP-Bereich" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="192.168.178.x" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="t1_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="192.168.179.x" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="FRITZ!Box-IP" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="192.168.178.1" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="t2_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="192.168.179.1" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Anbindung" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="LAN 1–3 → Switch 1" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="t3_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="LAN 4 (Gastzugang) → Switch 2" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="878" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="WLAN" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Privates WLAN (Router &amp; Repeater)" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="t4_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Gast-WLAN (Repeater)" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Geräte" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="PC, NAS, Pi-hole, Mesh-Repeater" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="t5_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Hue, Kameras, TV-Box" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="946" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_0" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7F8FA;strokeColor=#D5DAE1;fontSize=13;fontStyle=1;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Zugriff" vertex="1">
+          <mxGeometry height="34" width="190" x="200" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Voller Zugriff aufs Hauptnetz" vertex="1">
+          <mxGeometry height="34" width="335" x="390" y="980" as="geometry" />
+        </mxCell>
+        <mxCell id="t6_2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#D5DAE1;fontSize=13;align=left;verticalAlign=middle;spacingLeft=8;spacingRight=6;" value="Getrennt vom Hauptnetz" vertex="1">
+          <mxGeometry height="34" width="335" x="725" y="980" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
